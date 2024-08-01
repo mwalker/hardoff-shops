@@ -112,9 +112,7 @@
     "lng": 139.044428,
     "hours": "10:00～20:00",
     "telephone": "025-282-0545",
-    "colocated": [
-      "112001"
-    ],
+    "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101012"
   },
   {
@@ -1112,9 +1110,7 @@
     "lng": 139.580762,
     "hours": "11:00 ～ 20:00",
     "telephone": "0422-27-6892",
-    "colocated": [
-      "112002"
-    ],
+    "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101078"
   },
   {
@@ -4862,7 +4858,7 @@
     "address": "千葉県船橋市海神町3丁目124番3号",
     "lat": 35.6976957,
     "lng": 139.9748676,
-    "hours": null,
+    "hours": "10:00～20:00",
     "telephone": "047-401-3527",
     "colocated": [
       "101120"
