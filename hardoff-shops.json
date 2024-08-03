@@ -9942,6 +9942,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201444"
   },
   {
+    "shop_id": "201445",
+    "name": "ハードオフ都城大王店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "宮崎県",
+    "postcode": "885-0026",
+    "address": "宮崎県都城市大王町3街区20",
+    "lat": 31.73235,
+    "lng": 131.06043,
+    "hours": "10:00～20:00",
+    "telephone": "0986-21-8012",
+    "colocated": [
+      "203324"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201445"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -14229,6 +14246,23 @@
       "201444"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203323"
+  },
+  {
+    "shop_id": "203324",
+    "name": "オフハウス都城大王店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "宮崎県",
+    "postcode": "885-0026",
+    "address": "宮崎県都城市大王町3街区20",
+    "lat": 31.73235,
+    "lng": 131.06043,
+    "hours": "10:00～20:00",
+    "telephone": "0986-21-8013",
+    "colocated": [
+      "201445"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203324"
   },
   {
     "shop_id": "204002",
