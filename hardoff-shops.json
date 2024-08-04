@@ -1698,6 +1698,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101120"
   },
   {
+    "shop_id": "101121",
+    "name": "ハードオフ尾道新浜店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "広島県",
+    "postcode": "722-0014",
+    "address": "広島県尾道市新浜1-2-17",
+    "lat": 34.4025,
+    "lng": 133.18591,
+    "hours": "10:00～20:00",
+    "telephone": "0848-38-7073",
+    "colocated": [
+      "108049"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101121"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -4864,6 +4881,23 @@
       "101120"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108048"
+  },
+  {
+    "shop_id": "108049",
+    "name": "ホビーオフ尾道新浜店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "広島県",
+    "postcode": "722-0014",
+    "address": "広島県尾道市新浜1-2-17",
+    "lat": 34.4025,
+    "lng": 133.18591,
+    "hours": "10:00～20:00",
+    "telephone": "0848-38-7074",
+    "colocated": [
+      "101121"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108049"
   },
   {
     "shop_id": "113001",
