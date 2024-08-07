@@ -1688,8 +1688,8 @@
     "prefecture": "千葉県",
     "postcode": "273-0022",
     "address": "千葉県船橋市海神町3丁目124番3号",
-    "lat": 35.6976957,
-    "lng": 139.9748676,
+    "lat": 35.698385,
+    "lng": 139.97571,
     "hours": "10:00～20:00",
     "telephone": "047-401-3526",
     "colocated": [
@@ -4873,8 +4873,8 @@
     "prefecture": "千葉県",
     "postcode": "273-0022",
     "address": "千葉県船橋市海神町3丁目124番3号",
-    "lat": 35.6976957,
-    "lng": 139.9748676,
+    "lat": 35.698385,
+    "lng": 139.97571,
     "hours": "10:00～20:00",
     "telephone": "047-401-3527",
     "colocated": [
@@ -4997,6 +4997,21 @@
       "114001"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=113006"
+  },
+  {
+    "shop_id": "113007",
+    "name": "ハードオフ工具館上越土橋店",
+    "brand": "kougukan",
+    "domestic": true,
+    "prefecture": "新潟県",
+    "postcode": "943-0821",
+    "address": "新潟県上越市土橋2283",
+    "lat": 37.12889,
+    "lng": 138.24806,
+    "hours": "10:00～19:00",
+    "telephone": "025-520-5117",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=113007"
   },
   {
     "shop_id": "114001",
@@ -7720,7 +7735,7 @@
     "address": "愛知県知多郡東浦町緒川字家下30-1",
     "lat": 34.978809,
     "lng": 136.969243,
-    "hours": "10:30～20:00",
+    "hours": "10:30～20:00(買取受付は19:30まで)",
     "telephone": "0562-83-4204",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201286"
