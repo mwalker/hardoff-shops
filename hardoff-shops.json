@@ -101,6 +101,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101011"
   },
   {
+    "shop_id": "101012",
+    "name": "ハードオフ楽器館新潟近江店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "新潟県",
+    "postcode": "950-0971",
+    "address": "新潟県新潟市中央区近江3-1-40",
+    "lat": 37.903214,
+    "lng": 139.044428,
+    "hours": "10:00～20:00",
+    "telephone": "025-282-0545",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101012"
+  },
+  {
     "shop_id": "101013",
     "name": "ハードオフ長岡川崎店",
     "brand": "hard_off",
@@ -1084,6 +1099,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101077"
   },
   {
+    "shop_id": "101078",
+    "name": "ハードオフ楽器STUDIO吉祥寺店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "東京都",
+    "postcode": "180-0002",
+    "address": "東京都武蔵野市吉祥寺東町1-4-27アソルティ吉祥寺エスト２Ｆ",
+    "lat": 35.706816,
+    "lng": 139.580762,
+    "hours": "11:00 ～ 20:00",
+    "telephone": "0422-27-6892",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101078"
+  },
+  {
     "shop_id": "101079",
     "name": "ハードオフオーディオサロン吉祥寺店",
     "brand": "hard_off",
@@ -1658,8 +1688,8 @@
     "prefecture": "千葉県",
     "postcode": "273-0022",
     "address": "千葉県船橋市海神町3丁目124番3号",
-    "lat": 35.698385,
-    "lng": 139.97571,
+    "lat": 35.698227,
+    "lng": 139.9743023,
     "hours": "10:00～20:00",
     "telephone": "047-401-3526",
     "colocated": [
@@ -4843,8 +4873,8 @@
     "prefecture": "千葉県",
     "postcode": "273-0022",
     "address": "千葉県船橋市海神町3丁目124番3号",
-    "lat": 35.698385,
-    "lng": 139.97571,
+    "lat": 35.698227,
+    "lng": 139.9743023,
     "hours": "10:00～20:00",
     "telephone": "047-401-3527",
     "colocated": [
