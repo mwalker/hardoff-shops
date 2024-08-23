@@ -101,21 +101,6 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101011"
   },
   {
-    "shop_id": "101012",
-    "name": "ハードオフ楽器館新潟近江店",
-    "brand": "hard_off",
-    "domestic": true,
-    "prefecture": "新潟県",
-    "postcode": "950-0971",
-    "address": "新潟県新潟市中央区近江3-1-40",
-    "lat": 37.903214,
-    "lng": 139.044428,
-    "hours": "10:00～20:00",
-    "telephone": "025-282-0545",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=101012"
-  },
-  {
     "shop_id": "101013",
     "name": "ハードオフ長岡川崎店",
     "brand": "hard_off",
