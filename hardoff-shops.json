@@ -7423,7 +7423,8 @@
     "hours": "10:00～20:00",
     "telephone": "017-762-4422",
     "colocated": [
-      "203140"
+      "203140",
+      "208143"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201259"
   },
@@ -11831,7 +11832,8 @@
     "hours": "10:00～20:00",
     "telephone": "017-762-4433",
     "colocated": [
-      "201259"
+      "201259",
+      "208143"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203140"
   },
@@ -13229,7 +13231,9 @@
     "lng": 139.344771,
     "hours": "10:30～19:30",
     "telephone": "046-259-7203",
-    "colocated": [],
+    "colocated": [
+      "201447"
+    ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203246"
   },
   {
