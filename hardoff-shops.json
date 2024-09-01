@@ -9994,6 +9994,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201445"
   },
   {
+    "shop_id": "201447",
+    "name": "ハードオフ厚木戸室店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "神奈川県",
+    "postcode": "243-0031",
+    "address": "神奈川県厚木市戸室5-6-1",
+    "lat": 35.447141,
+    "lng": 139.344771,
+    "hours": "10:30～19:30",
+    "telephone": "046-259-8866",
+    "colocated": [
+      "203246"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201447"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -16475,6 +16492,24 @@
     "telephone": "0857-39-2610",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208141"
+  },
+  {
+    "shop_id": "208143",
+    "name": "ホビーオフ青森中央店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "青森県",
+    "postcode": "030-0847",
+    "address": "青森県青森市東大野2-8-7",
+    "lat": 40.79881,
+    "lng": 140.744117,
+    "hours": "10:00～20:00",
+    "telephone": "017-762-4422",
+    "colocated": [
+      "201259",
+      "203140"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208143"
   },
   {
     "shop_id": "209001",
