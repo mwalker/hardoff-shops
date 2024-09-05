@@ -9994,6 +9994,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201445"
   },
   {
+    "shop_id": "201446",
+    "name": "ハードオフ愛川店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "神奈川県",
+    "postcode": "243-0303",
+    "address": "神奈川県愛甲郡愛川町中津1591-1",
+    "lat": 35.52792,
+    "lng": 139.33108,
+    "hours": "11:00～20:00",
+    "telephone": "046-265-0886",
+    "colocated": [
+      "208142"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201446"
+  },
+  {
     "shop_id": "201447",
     "name": "ハードオフ厚木戸室店",
     "brand": "hard_off",
@@ -16492,6 +16509,23 @@
     "telephone": "0857-39-2610",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208141"
+  },
+  {
+    "shop_id": "208142",
+    "name": "ホビーオフ愛川店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "神奈川県",
+    "postcode": "243-0303",
+    "address": "神奈川県愛甲郡愛川町中津1591-1",
+    "lat": 35.52792,
+    "lng": 139.33108,
+    "hours": "11:00～20:00",
+    "telephone": "046-265-0886",
+    "colocated": [
+      "201446"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208142"
   },
   {
     "shop_id": "208143",
