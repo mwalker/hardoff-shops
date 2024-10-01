@@ -10003,7 +10003,7 @@
     "address": "神奈川県愛甲郡愛川町中津1591-1",
     "lat": 35.52792,
     "lng": 139.33108,
-    "hours": "11:00～20:00",
+    "hours": "11:00～20:００（平日） 10：00～20：00（土日祝）",
     "telephone": "046-265-0886",
     "colocated": [
       "208142"
@@ -16520,7 +16520,7 @@
     "address": "神奈川県愛甲郡愛川町中津1591-1",
     "lat": 35.52792,
     "lng": 139.33108,
-    "hours": "11:00～20:00",
+    "hours": "11:00～20:00（平日） 10：00～20：00（土日祝）",
     "telephone": "046-265-0886",
     "colocated": [
       "201446"
@@ -16544,6 +16544,21 @@
       "203140"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208143"
+  },
+  {
+    "shop_id": "208144",
+    "name": "ホビーオフイオン札幌元町店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "065-0031",
+    "address": "北海道札幌市東区北三十一条東15丁目1-1",
+    "lat": 43.10194,
+    "lng": 141.36858,
+    "hours": null,
+    "telephone": "011-374-6390",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208144"
   },
   {
     "shop_id": "209001",
