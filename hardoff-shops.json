@@ -1700,6 +1700,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101121"
   },
   {
+    "shop_id": "101123",
+    "name": "ハードオフ大阪大正店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "551-0011",
+    "address": "大阪府大阪市大正区小林東3-4-18",
+    "lat": 34.64701,
+    "lng": 135.4714,
+    "hours": "10:30～19:30",
+    "telephone": "06-6964-0827",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101123"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
