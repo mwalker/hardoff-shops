@@ -10049,6 +10049,26 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201447"
   },
   {
+    "shop_id": "201448",
+    "name": "ハードオフ千葉おゆみ野店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "266-0032",
+    "address": "千葉県千葉市緑区おゆみ野中央2-13-8",
+    "lat": 35.55406,
+    "lng": 140.163464,
+    "hours": null,
+    "telephone": "043-497-2965",
+    "colocated": [
+      "101120",
+      "108048",
+      "203325",
+      "208145"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201448"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -14358,6 +14378,26 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203324"
   },
   {
+    "shop_id": "203325",
+    "name": "オフハウス千葉おゆみ野店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "266-0032",
+    "address": "千葉県千葉市緑区おゆみ野中央2-13-8",
+    "lat": 35.55406,
+    "lng": 140.163464,
+    "hours": null,
+    "telephone": "043-497-2966",
+    "colocated": [
+      "101120",
+      "108048",
+      "201448",
+      "208145"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203325"
+  },
+  {
     "shop_id": "204002",
     "name": "モードオフ八王子大和田店",
     "brand": "mode_off",
@@ -16576,10 +16616,30 @@
     "address": "北海道札幌市東区北三十一条東15丁目1-1",
     "lat": 43.10194,
     "lng": 141.36858,
-    "hours": null,
+    "hours": "10:00～21:00",
     "telephone": "011-374-6390",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208144"
+  },
+  {
+    "shop_id": "208145",
+    "name": "ホビーオフ千葉おゆみ野店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "266-0032",
+    "address": "千葉県千葉市緑区おゆみ野中央2-13-8",
+    "lat": 35.55406,
+    "lng": 140.163464,
+    "hours": null,
+    "telephone": "043-497-2968",
+    "colocated": [
+      "101120",
+      "108048",
+      "201448",
+      "203325"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208145"
   },
   {
     "shop_id": "209001",
