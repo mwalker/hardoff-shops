@@ -10064,6 +10064,26 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201448"
   },
   {
+    "shop_id": "201449",
+    "name": "ハードオフ長府店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "山口県",
+    "postcode": "752-0928",
+    "address": "山口県下関市長府才川1-627-3",
+    "lat": 34.02835,
+    "lng": 131.01012,
+    "hours": "10:30～20:00",
+    "telephone": "083-242-1311",
+    "colocated": [
+      "201194",
+      "203076",
+      "203326",
+      "208146"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201449"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -14394,6 +14414,26 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203325"
   },
   {
+    "shop_id": "203326",
+    "name": "オフハウス長府店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "山口県",
+    "postcode": "752-0928",
+    "address": "山口県下関市長府才川1-627-3",
+    "lat": 34.02835,
+    "lng": 131.01012,
+    "hours": "10:30～20:00",
+    "telephone": "083-242-1313",
+    "colocated": [
+      "201194",
+      "201449",
+      "203076",
+      "208146"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203326"
+  },
+  {
     "shop_id": "204002",
     "name": "モードオフ八王子大和田店",
     "brand": "mode_off",
@@ -16634,6 +16674,26 @@
       "203325"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208145"
+  },
+  {
+    "shop_id": "208146",
+    "name": "ホビーオフ長府店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "山口県",
+    "postcode": "752-0928",
+    "address": "山口県下関市長府才川1-627-3",
+    "lat": 34.02835,
+    "lng": 131.01012,
+    "hours": null,
+    "telephone": "083-242-1312",
+    "colocated": [
+      "201194",
+      "201449",
+      "203076",
+      "203326"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208146"
   },
   {
     "shop_id": "209001",
