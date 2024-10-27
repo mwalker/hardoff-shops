@@ -1715,6 +1715,24 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101123"
   },
   {
+    "shop_id": "101124",
+    "name": "ハードオフ広島可部店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "広島県",
+    "postcode": "731-0221",
+    "address": "広島県広島市安佐北区可部7-4-13",
+    "lat": 34.522915,
+    "lng": 132.51253,
+    "hours": "10:00～20:00",
+    "telephone": "082-554-8521",
+    "colocated": [
+      "103099",
+      "108050"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101124"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -3760,6 +3778,24 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=103098"
   },
   {
+    "shop_id": "103099",
+    "name": "オフハウス広島可部店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "広島県",
+    "postcode": "731-0221",
+    "address": "広島県広島市安佐北区可部7-4-13",
+    "lat": 34.522915,
+    "lng": 132.51253,
+    "hours": "10:00～20:00",
+    "telephone": "082-554-8522",
+    "colocated": [
+      "101124",
+      "108050"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=103099"
+  },
+  {
     "shop_id": "104003",
     "name": "モードオフ吉祥寺店",
     "brand": "mode_off",
@@ -4898,6 +4934,24 @@
       "101121"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108049"
+  },
+  {
+    "shop_id": "108050",
+    "name": "ホビーオフ広島可部店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "広島県",
+    "postcode": "731-0221",
+    "address": "広島県広島市安佐北区可部7-4-13",
+    "lat": 34.522915,
+    "lng": 132.51253,
+    "hours": "10:00～20:00",
+    "telephone": "082-554-8523",
+    "colocated": [
+      "101124",
+      "103099"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108050"
   },
   {
     "shop_id": "113001",
@@ -15287,9 +15341,7 @@
     "lng": 139.972993,
     "hours": "10:00～21：00",
     "telephone": "047-170-1681",
-    "colocated": [
-      "202020"
-    ],
+    "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208058"
   },
   {
