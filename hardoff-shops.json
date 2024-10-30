@@ -10133,6 +10133,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201449"
   },
   {
+    "shop_id": "201450",
+    "name": "ハードオフ石巻店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "宮城県",
+    "postcode": "986-0861",
+    "address": "宮城県石巻市蛇田金津町15-1",
+    "lat": 38.440605,
+    "lng": 141.28264,
+    "hours": "10:00～20:00",
+    "telephone": "0225-25-4575",
+    "colocated": [
+      "203327"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201450"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -14474,6 +14491,23 @@
       "208146"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203326"
+  },
+  {
+    "shop_id": "203327",
+    "name": "オフハウス石巻店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "宮城県",
+    "postcode": "986-0861",
+    "address": "宮城県石巻市蛇田金津町15-1",
+    "lat": 38.440605,
+    "lng": 141.28264,
+    "hours": "10:00～20:00",
+    "telephone": "0225-25-4575",
+    "colocated": [
+      "201450"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203327"
   },
   {
     "shop_id": "204002",
