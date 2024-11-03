@@ -10150,6 +10150,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201450"
   },
   {
+    "shop_id": "201451",
+    "name": "ハードオフ札幌清田店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "004-0859",
+    "address": "北海道札幌市清田区清田410-2",
+    "lat": 42.9958,
+    "lng": 141.4174,
+    "hours": "10:00~20:00",
+    "telephone": "011-807-9880",
+    "colocated": [
+      "213004"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201451"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -16768,6 +16785,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208146"
   },
   {
+    "shop_id": "208147",
+    "name": "ホビーオフ福知山荒河店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "京都府",
+    "postcode": "620-0063",
+    "address": "京都府福知山市荒河新町65",
+    "lat": 35.31033,
+    "lng": 135.10941,
+    "hours": "10:00～20:00",
+    "telephone": "0773-45-4200",
+    "colocated": [
+      "213003"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208147"
+  },
+  {
     "shop_id": "209001",
     "name": "ブックオン四街道店",
     "brand": "book_on",
@@ -16817,6 +16851,40 @@
     "telephone": "0436-98-2226",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=213002"
+  },
+  {
+    "shop_id": "213003",
+    "name": "ハードオフ工具館福知山荒河店",
+    "brand": "kougukan",
+    "domestic": true,
+    "prefecture": "京都府",
+    "postcode": "620-0063",
+    "address": "京都府福知山市荒河新町65",
+    "lat": 35.31033,
+    "lng": 135.10941,
+    "hours": "10:00～20:00",
+    "telephone": "0773-45-6565",
+    "colocated": [
+      "208147"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=213003"
+  },
+  {
+    "shop_id": "213004",
+    "name": "ハードオフ工具館札幌清田店",
+    "brand": "kougukan",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "004-0859",
+    "address": "北海道札幌市清田区清田410-2",
+    "lat": 42.9958,
+    "lng": 141.4174,
+    "hours": "10:00~20:00",
+    "telephone": "011-807-9880",
+    "colocated": [
+      "201451"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=213004"
   },
   {
     "shop_id": "231001",
