@@ -10104,8 +10104,8 @@
     "prefecture": "千葉県",
     "postcode": "266-0032",
     "address": "千葉県千葉市緑区おゆみ野中央2-13-8",
-    "lat": 35.5539639,
-    "lng": 140.1642059,
+    "lat": 35.554015,
+    "lng": 140.164786,
     "hours": "10:00～20:00",
     "telephone": "043-497-2965",
     "colocated": [
@@ -10165,6 +10165,23 @@
       "213004"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201451"
+  },
+  {
+    "shop_id": "201452",
+    "name": "ハードオフイオンタウン泡瀬店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "沖縄県",
+    "postcode": "904-2172",
+    "address": "沖縄県沖縄市泡瀬4-5-7",
+    "lat": 26.321341234127,
+    "lng": 127.8295261754,
+    "hours": null,
+    "telephone": "098-989-1360",
+    "colocated": [
+      "203328"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201452"
   },
   {
     "shop_id": "202003",
@@ -14481,8 +14498,8 @@
     "prefecture": "千葉県",
     "postcode": "266-0032",
     "address": "千葉県千葉市緑区おゆみ野中央2-13-8",
-    "lat": 35.5539639,
-    "lng": 140.1642059,
+    "lat": 35.554015,
+    "lng": 140.164783,
     "hours": "10:00～20:00",
     "telephone": "043-497-2966",
     "colocated": [
@@ -14525,6 +14542,23 @@
       "201450"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203327"
+  },
+  {
+    "shop_id": "203328",
+    "name": "オフハウスイオンタウン泡瀬店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "沖縄県",
+    "postcode": "904-2172",
+    "address": "沖縄県沖縄市泡瀬4-5-7",
+    "lat": 26.321341234127,
+    "lng": 127.8295261754,
+    "hours": null,
+    "telephone": "098-989-1439",
+    "colocated": [
+      "201452"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203328"
   },
   {
     "shop_id": "204002",
@@ -16756,8 +16790,8 @@
     "prefecture": "千葉県",
     "postcode": "266-0032",
     "address": "千葉県千葉市緑区おゆみ野中央2-13-8",
-    "lat": 35.5539639,
-    "lng": 140.1642059,
+    "lat": 35.554015,
+    "lng": 140.164786,
     "hours": "10:00～20:00",
     "telephone": "043-497-2968",
     "colocated": [
