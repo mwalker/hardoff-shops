@@ -10182,6 +10182,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201452"
   },
   {
+    "shop_id": "201453",
+    "name": "ハードオフ草加店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "埼玉県",
+    "postcode": "340-0043",
+    "address": "埼玉県草加市草加3丁目4-3",
+    "lat": 35.83639,
+    "lng": 139.79762,
+    "hours": "10：30～19：30",
+    "telephone": "048-951-0821",
+    "colocated": [
+      "208148"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201453"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -16830,6 +16847,23 @@
       "213003"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208147"
+  },
+  {
+    "shop_id": "208148",
+    "name": "ホビーオフ草加店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "埼玉県",
+    "postcode": "340-0043",
+    "address": "埼玉県草加市草加3丁目4-3",
+    "lat": 35.83639,
+    "lng": 139.79762,
+    "hours": "10:30～19:30",
+    "telephone": "018-951-0821",
+    "colocated": [
+      "201453"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208148"
   },
   {
     "shop_id": "209001",
