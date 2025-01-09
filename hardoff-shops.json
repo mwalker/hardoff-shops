@@ -1084,21 +1084,6 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101077"
   },
   {
-    "shop_id": "101078",
-    "name": "ハードオフ楽器STUDIO吉祥寺店",
-    "brand": "hard_off",
-    "domestic": true,
-    "prefecture": "東京都",
-    "postcode": "180-0002",
-    "address": "東京都武蔵野市吉祥寺東町1-4-27アソルティ吉祥寺エスト２Ｆ",
-    "lat": 35.706816,
-    "lng": 139.580762,
-    "hours": "11:00 ～ 20:00",
-    "telephone": "0422-27-6892",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=101078"
-  },
-  {
     "shop_id": "101079",
     "name": "ハードオフオーディオサロン吉祥寺店",
     "brand": "hard_off",
