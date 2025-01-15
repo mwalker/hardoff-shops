@@ -16851,6 +16851,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208148"
   },
   {
+    "shop_id": "208149",
+    "name": "ホビーオフ姫路網干店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "671-1235",
+    "address": "兵庫県姫路市網干区余子浜233-1",
+    "lat": 34.785822,
+    "lng": 134.586422,
+    "hours": "10:00～21:00",
+    "telephone": "079-271-5533",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208149"
+  },
+  {
     "shop_id": "209001",
     "name": "ブックオン四街道店",
     "brand": "book_on",
