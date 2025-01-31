@@ -16951,6 +16951,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=213004"
   },
   {
+    "shop_id": "213005",
+    "name": "ハードオフ工具館君津店",
+    "brand": "kougukan",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "299-1173",
+    "address": "千葉県君津市外箕輪三丁目5-28",
+    "lat": 35.322567,
+    "lng": 139.923874,
+    "hours": "10:00～20:00",
+    "telephone": "0439-27-0845",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=213005"
+  },
+  {
     "shop_id": "231001",
     "name": "アウトドア＆スポーツ甲府国母店",
     "brand": "outdoor",
