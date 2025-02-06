@@ -6347,21 +6347,6 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201135"
   },
   {
-    "shop_id": "201138",
-    "name": "ハードオフさいたま吉野町店",
-    "brand": "hard_off",
-    "domestic": true,
-    "prefecture": "埼玉県",
-    "postcode": "331-0811",
-    "address": "埼玉県さいたま市北区吉野町2-211-6",
-    "lat": 35.958838,
-    "lng": 139.607394,
-    "hours": "閉店致しました",
-    "telephone": "048-661-7511",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=201138"
-  },
-  {
     "shop_id": "201139",
     "name": "ハードオフ高知高須店",
     "brand": "hard_off",
@@ -10182,6 +10167,23 @@
       "208148"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201453"
+  },
+  {
+    "shop_id": "201454",
+    "name": "ハードオフ座間店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "神奈川県",
+    "postcode": "252-0001",
+    "address": "神奈川県座間市相模が丘4-42-1",
+    "lat": 35.50337,
+    "lng": 139.42333,
+    "hours": "10:30～19:30",
+    "telephone": "046-204-9910",
+    "colocated": [
+      "208150"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201454"
   },
   {
     "shop_id": "202003",
@@ -16866,6 +16868,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208149"
   },
   {
+    "shop_id": "208150",
+    "name": "ホビーオフ座間店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "神奈川県",
+    "postcode": "252-0001",
+    "address": "神奈川県座間市相模が丘4-42-1",
+    "lat": 35.50337,
+    "lng": 139.42333,
+    "hours": "10:30～19:30",
+    "telephone": "046-204-9920",
+    "colocated": [
+      "201454"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208150"
+  },
+  {
     "shop_id": "209001",
     "name": "ブックオン四街道店",
     "brand": "book_on",
@@ -16960,7 +16979,7 @@
     "address": "千葉県君津市外箕輪三丁目5-28",
     "lat": 35.322567,
     "lng": 139.923874,
-    "hours": "10:00～20:00",
+    "hours": "10:00～19:00",
     "telephone": "0439-27-0845",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=213005"
