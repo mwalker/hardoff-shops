@@ -10184,6 +10184,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201454"
   },
   {
+    "shop_id": "201455",
+    "name": "ハードオフ湖西店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "静岡県",
+    "postcode": "431-0301",
+    "address": "静岡県湖西市新居町中之郷2296-8",
+    "lat": 34.70435,
+    "lng": 137.55151,
+    "hours": "10:00～19:30",
+    "telephone": "053-488-8102",
+    "colocated": [
+      "208151"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201455"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -16879,6 +16896,23 @@
       "201454"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208150"
+  },
+  {
+    "shop_id": "208151",
+    "name": "ホビーオフ湖西店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "静岡県",
+    "postcode": "431-0301",
+    "address": "静岡県湖西市新居町中之郷2296-8",
+    "lat": 34.70435,
+    "lng": 137.55151,
+    "hours": "10:00～19:30",
+    "telephone": "053-488-4881",
+    "colocated": [
+      "201455"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208151"
   },
   {
     "shop_id": "209001",
