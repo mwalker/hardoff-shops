@@ -10201,6 +10201,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201455"
   },
   {
+    "shop_id": "201456",
+    "name": "ハードオフ兵庫太子店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "671-1521",
+    "address": "兵庫県揖保郡太子町東出262-1",
+    "lat": 34.832683,
+    "lng": 134.5935364,
+    "hours": "10:00～20:00",
+    "telephone": "079-275-1311",
+    "colocated": [
+      "208152"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201456"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -16913,6 +16930,23 @@
       "201455"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208151"
+  },
+  {
+    "shop_id": "208152",
+    "name": "ホビーオフ兵庫太子店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "671-1521",
+    "address": "兵庫県揖保郡太子町東出262-1",
+    "lat": 34.832683,
+    "lng": 134.5935364,
+    "hours": "10:00～20:00",
+    "telephone": "079-275-1311",
+    "colocated": [
+      "201456"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208152"
   },
   {
     "shop_id": "209001",
