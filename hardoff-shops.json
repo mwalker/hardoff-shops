@@ -8761,21 +8761,6 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201360"
   },
   {
-    "shop_id": "201362",
-    "name": "ハードオフ沖縄泡瀬店",
-    "brand": "hard_off",
-    "domestic": true,
-    "prefecture": "沖縄県",
-    "postcode": "904-2161",
-    "address": "沖縄県沖縄市古謝2丁目19-1",
-    "lat": 26.333163,
-    "lng": 127.835286,
-    "hours": "11:00～20:00",
-    "telephone": "098-989-1360",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=201362"
-  },
-  {
     "shop_id": "201363",
     "name": "ハードオフAUDIODIGITAL館東大宮駅前店",
     "brand": "hard_off",
@@ -10390,21 +10375,6 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=202010"
   },
   {
-    "shop_id": "202012",
-    "name": "ブックオフ行徳駅前店",
-    "brand": "book_off",
-    "domestic": true,
-    "prefecture": "千葉県",
-    "postcode": "272-0133",
-    "address": "千葉県市川市行徳駅前1-27-13",
-    "lat": 35.681403,
-    "lng": 139.916644,
-    "hours": "10:00～22:00 ※新型コロナ感染者数の増加に伴い2月１日～当面の間21時閉店",
-    "telephone": "047-307-1611",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=202012"
-  },
-  {
     "shop_id": "202013",
     "name": "ブックオフ長崎葉山店",
     "brand": "book_off",
@@ -10523,21 +10493,6 @@
       "208050"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=202019"
-  },
-  {
-    "shop_id": "202020",
-    "name": "ブックオフイトーヨーカドー柏店",
-    "brand": "book_off",
-    "domestic": true,
-    "prefecture": "千葉県",
-    "postcode": "277-0005",
-    "address": "千葉県柏市柏2-3-15 イトーヨーカドー 6F",
-    "lat": 35.861426,
-    "lng": 139.972993,
-    "hours": "10:00～21：00",
-    "telephone": "04-7170-1680",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=202020"
   },
   {
     "shop_id": "202022",
@@ -13732,21 +13687,6 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203265"
   },
   {
-    "shop_id": "203267",
-    "name": "オフハウス沖縄泡瀬店",
-    "brand": "off_house",
-    "domestic": true,
-    "prefecture": "沖縄県",
-    "postcode": "904-2161",
-    "address": "沖縄県沖縄市古謝2丁目19-1",
-    "lat": 26.333163,
-    "lng": 127.835286,
-    "hours": "11:00~20:00",
-    "telephone": "098-989-1439",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=203267"
-  },
-  {
     "shop_id": "203269",
     "name": "オフハウス川越今福店",
     "brand": "off_house",
@@ -15477,21 +15417,6 @@
       "203220"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208054"
-  },
-  {
-    "shop_id": "208058",
-    "name": "ホビーオフイトーヨーカドー柏店",
-    "brand": "hobby_off",
-    "domestic": true,
-    "prefecture": "千葉県",
-    "postcode": "277-0005",
-    "address": "千葉県柏市柏2-3-15 イトーヨーカドー 6F",
-    "lat": 35.861426,
-    "lng": 139.972993,
-    "hours": "10:00～21：00",
-    "telephone": "047-170-1681",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=208058"
   },
   {
     "shop_id": "208059",
