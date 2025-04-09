@@ -2299,6 +2299,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=102042"
   },
   {
+    "shop_id": "102043",
+    "name": "ブックオフドン・キホーテ柏駅前店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "277-0005",
+    "address": "千葉県柏市柏1-3-1",
+    "lat": 35.86054,
+    "lng": 139.97138,
+    "hours": null,
+    "telephone": "04-7136-7442",
+    "colocated": [
+      "108052"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=102043"
+  },
+  {
     "shop_id": "103001",
     "name": "オフハウス柏崎店",
     "brand": "off_house",
@@ -4973,6 +4990,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108051"
   },
   {
+    "shop_id": "108052",
+    "name": "ホビーオフドン・キホーテ柏駅前店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "277-0005",
+    "address": "千葉県柏市柏1-3-1",
+    "lat": 35.86054,
+    "lng": 139.97138,
+    "hours": null,
+    "telephone": "04-7136-7443",
+    "colocated": [
+      "102043"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108052"
+  },
+  {
     "shop_id": "113001",
     "name": "ハードオフ工具館新潟近江店",
     "brand": "kougukan",
@@ -6372,12 +6406,14 @@
     "domestic": true,
     "prefecture": "静岡県",
     "postcode": "416-0951",
-    "address": "静岡県富士市日乃出町174",
+    "address": "静岡県富士市米之宮町258",
     "lat": 35.162992,
     "lng": 138.668004,
     "hours": "10:00～20:00",
     "telephone": "0545-67-2633",
-    "colocated": [],
+    "colocated": [
+      "203329"
+    ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201135"
   },
   {
