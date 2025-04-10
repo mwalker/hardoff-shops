@@ -14603,6 +14603,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203328"
   },
   {
+    "shop_id": "203329",
+    "name": "オフハウス富士店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "静岡県",
+    "postcode": "416-0951",
+    "address": "静岡県富士市米之宮町258",
+    "lat": 35.165219,
+    "lng": 138.657403,
+    "hours": "10:00～20:00",
+    "telephone": "0545-67-2733",
+    "colocated": [
+      "201135"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203329"
+  },
+  {
     "shop_id": "204002",
     "name": "モードオフ八王子大和田店",
     "brand": "mode_off",
