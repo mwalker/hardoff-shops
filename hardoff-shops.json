@@ -5007,6 +5007,25 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108052"
   },
   {
+    "shop_id": "108053",
+    "name": "ホビーオフ16号狭山店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "埼玉県",
+    "postcode": "350-1332",
+    "address": "埼玉県狭山市下奥富505-1",
+    "lat": 35.877042,
+    "lng": 139.430016,
+    "hours": "10:00～20:00",
+    "telephone": "04-2954-6577",
+    "colocated": [
+      "112003",
+      "201004",
+      "203198"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108053"
+  },
+  {
     "shop_id": "113001",
     "name": "ハードオフ工具館新潟近江店",
     "brand": "kougukan",
