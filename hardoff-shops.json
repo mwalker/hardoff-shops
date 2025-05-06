@@ -10294,6 +10294,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201456"
   },
   {
+    "shop_id": "201457",
+    "name": "ハードオフ小倉沼新町店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "福岡県",
+    "postcode": "800-0218",
+    "address": "福岡県北九州市小倉南区沼新町1丁目3-16",
+    "lat": 33.852161,
+    "lng": 130.945816,
+    "hours": "10:00～20:00",
+    "telephone": "093-383-3117",
+    "colocated": [
+      "203330"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201457"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -14641,6 +14658,23 @@
       "201135"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203329"
+  },
+  {
+    "shop_id": "203330",
+    "name": "オフハウス小倉沼新町店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "福岡県",
+    "postcode": "800-0218",
+    "address": "福岡県北九州市小倉南区沼新町1丁目3-16",
+    "lat": 33.852161,
+    "lng": 130.945816,
+    "hours": "10:00～20:00",
+    "telephone": "093-383-3135",
+    "colocated": [
+      "201457"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203330"
   },
   {
     "shop_id": "204002",
