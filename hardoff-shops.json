@@ -10311,6 +10311,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201457"
   },
   {
+    "shop_id": "201458",
+    "name": "ハードオフ福島南店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "福島県",
+    "postcode": "960-8152",
+    "address": "福島県福島市鳥谷野扇田69-1",
+    "lat": 37.73288,
+    "lng": 140.46614,
+    "hours": "10：00～20：00",
+    "telephone": "024-529-6684",
+    "colocated": [
+      "208153"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201458"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -17016,6 +17033,23 @@
       "201456"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208152"
+  },
+  {
+    "shop_id": "208153",
+    "name": "ホビーオフ福島南店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "福島県",
+    "postcode": "960-8152",
+    "address": "福島県福島市鳥谷野扇田69-1",
+    "lat": 37.73288,
+    "lng": 140.46614,
+    "hours": "10：00～20：00",
+    "telephone": "024-529-6684",
+    "colocated": [
+      "201458"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208153"
   },
   {
     "shop_id": "209001",
