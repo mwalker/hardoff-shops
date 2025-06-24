@@ -10328,6 +10328,24 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201458"
   },
   {
+    "shop_id": "201459",
+    "name": "ハードオフ愛甲石田店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "神奈川県",
+    "postcode": "259-1114",
+    "address": "神奈川県伊勢原市高森6-2-3",
+    "lat": 35.414351,
+    "lng": 139.334808,
+    "hours": "10:00～20:00",
+    "telephone": "0463-20-9441",
+    "colocated": [
+      "203331",
+      "208154"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201459"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -14694,6 +14712,24 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203330"
   },
   {
+    "shop_id": "203331",
+    "name": "オフハウス愛甲石田店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "神奈川県",
+    "postcode": "259-1114",
+    "address": "神奈川県伊勢原市高森6-2-3",
+    "lat": 35.414351,
+    "lng": 139.334808,
+    "hours": "10:00～20:00",
+    "telephone": "0463-20-9442",
+    "colocated": [
+      "201459",
+      "208154"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203331"
+  },
+  {
     "shop_id": "204002",
     "name": "モードオフ八王子大和田店",
     "brand": "mode_off",
@@ -17050,6 +17086,24 @@
       "201458"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208153"
+  },
+  {
+    "shop_id": "208154",
+    "name": "ホビーオフ愛甲石田店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "神奈川県",
+    "postcode": "259-1114",
+    "address": "神奈川県伊勢原市高森6-2-3",
+    "lat": 35.414351,
+    "lng": 139.334808,
+    "hours": "10:00～20:00",
+    "telephone": "0463-20-9446",
+    "colocated": [
+      "201459",
+      "203331"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208154"
   },
   {
     "shop_id": "209001",
