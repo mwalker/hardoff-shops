@@ -14730,6 +14730,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203331"
   },
   {
+    "shop_id": "203332",
+    "name": "オフハウス古川バイパス店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "宮城県",
+    "postcode": "989-6136",
+    "address": "宮城県大崎市古川穂波3丁目4-1",
+    "lat": 38.56645,
+    "lng": 140.94673,
+    "hours": "10:00～20:00",
+    "telephone": "0229-25-8891",
+    "colocated": [
+      "205011"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203332"
+  },
+  {
     "shop_id": "204002",
     "name": "モードオフ八王子大和田店",
     "brand": "mode_off",
@@ -14884,6 +14901,23 @@
       "208099"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=205010"
+  },
+  {
+    "shop_id": "205011",
+    "name": "ガレージオフ古川バイパス店",
+    "brand": "garage_off",
+    "domestic": true,
+    "prefecture": "宮城県",
+    "postcode": "989-6136",
+    "address": "宮城県大崎市古川穂波3丁目4-1",
+    "lat": 38.56645,
+    "lng": 140.94673,
+    "hours": "10:00～20:00",
+    "telephone": "0229-25-8892",
+    "colocated": [
+      "203332"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=205011"
   },
   {
     "shop_id": "206001",
