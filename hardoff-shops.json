@@ -1735,6 +1735,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101125"
   },
   {
+    "shop_id": "101126",
+    "name": "ハードオフ学芸大学駅前店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "東京都",
+    "postcode": "152-0004",
+    "address": "東京都目黒区鷹番2丁目15-12",
+    "lat": 35.629055,
+    "lng": 139.686935,
+    "hours": "10:00～20:00",
+    "telephone": "03-6303-3077",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101126"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
