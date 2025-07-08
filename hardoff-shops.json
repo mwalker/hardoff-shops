@@ -1750,6 +1750,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101126"
   },
   {
+    "shop_id": "101127",
+    "name": "ハードオフ宝塚店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "665-0835",
+    "address": "兵庫県宝塚市旭町1丁目2",
+    "lat": 34.807506,
+    "lng": 135.354121,
+    "hours": "10:00~19:00",
+    "telephone": "0797-62-9980",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101127"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
