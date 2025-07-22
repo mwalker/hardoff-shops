@@ -10376,6 +10376,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201459"
   },
   {
+    "shop_id": "201460",
+    "name": "ハードオフ鹿沼店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "栃木県",
+    "postcode": "322-0028",
+    "address": "栃木県鹿沼市栄町2-16-2",
+    "lat": 36.552379,
+    "lng": 139.77681,
+    "hours": "10:00~19:00",
+    "telephone": "0289-74-5764",
+    "colocated": [
+      "203157"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201460"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
