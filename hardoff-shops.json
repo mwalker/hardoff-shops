@@ -1761,7 +1761,10 @@
     "lng": 135.354118,
     "hours": "10:00~19:00",
     "telephone": "0797-62-9980",
-    "colocated": [],
+    "colocated": [
+      "201461",
+      "208155"
+    ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101127"
   },
   {
