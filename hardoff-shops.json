@@ -1761,10 +1761,7 @@
     "lng": 135.354118,
     "hours": "10:00~19:00",
     "telephone": "0797-62-9980",
-    "colocated": [
-      "201461",
-      "208155"
-    ],
+    "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101127"
   },
   {
@@ -10396,6 +10393,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201460"
   },
   {
+    "shop_id": "201461",
+    "name": "ハードオフ姫路砥堀店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "670-0802",
+    "address": "兵庫県姫路市砥堀ニレの木9",
+    "lat": 34.86662,
+    "lng": 134.72727,
+    "hours": "10:00～19:00",
+    "telephone": "079-280-1401",
+    "colocated": [
+      "208155"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201461"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -17190,6 +17204,23 @@
       "203331"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208154"
+  },
+  {
+    "shop_id": "208155",
+    "name": "ホビーオフ姫路砥堀店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "670-0802",
+    "address": "兵庫県姫路市砥堀ニレの木9",
+    "lat": 34.86662,
+    "lng": 134.72727,
+    "hours": "10:00～19:00",
+    "telephone": "079-280-1402",
+    "colocated": [
+      "201461"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208155"
   },
   {
     "shop_id": "209001",
