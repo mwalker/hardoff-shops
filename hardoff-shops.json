@@ -5056,6 +5056,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108053"
   },
   {
+    "shop_id": "108054",
+    "name": "ホビーオフそよら金剛",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "589-0011",
+    "address": "大阪府大阪狭山市半田1丁目22",
+    "lat": 34.49693,
+    "lng": 135.55748,
+    "hours": "10:00～21:00",
+    "telephone": "072-349-6623",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108054"
+  },
+  {
     "shop_id": "113001",
     "name": "ハードオフ工具館新潟近江店",
     "brand": "kougukan",
@@ -10410,6 +10425,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201461"
   },
   {
+    "shop_id": "201462",
+    "name": "ハードオフ三田店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "669-1322",
+    "address": "兵庫県三田市すずかけ台4-12-1三田ウッディ",
+    "lat": 34.907204,
+    "lng": 135.202563,
+    "hours": "10:00～20:00",
+    "telephone": "079-553-2127",
+    "colocated": [
+      "208156"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201462"
+  },
+  {
     "shop_id": "201464",
     "name": "ハードオフ横浜青葉店",
     "brand": "hard_off",
@@ -10426,6 +10458,23 @@
       "208157"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201464"
+  },
+  {
+    "shop_id": "201465",
+    "name": "ハードオフ関店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "岐阜県",
+    "postcode": "501-3246",
+    "address": "岐阜県関市緑ケ丘2丁目5-31",
+    "lat": 35.49157,
+    "lng": 136.89936,
+    "hours": "10:30～19:30",
+    "telephone": "0575-29-3590",
+    "colocated": [
+      "208158"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201465"
   },
   {
     "shop_id": "202003",
@@ -17259,6 +17308,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208155"
   },
   {
+    "shop_id": "208156",
+    "name": "ホビーオフ三田店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "669-1322",
+    "address": "兵庫県三田市すずかけ台4-12-1三田ウッディ",
+    "lat": 34.907204,
+    "lng": 135.202563,
+    "hours": "10:00～20:00",
+    "telephone": "079-553-2127",
+    "colocated": [
+      "201462"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208156"
+  },
+  {
     "shop_id": "208157",
     "name": "ホビーオフ横浜青葉店",
     "brand": "hobby_off",
@@ -17275,6 +17341,23 @@
       "203334"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208157"
+  },
+  {
+    "shop_id": "208158",
+    "name": "ホビーオフ関店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "岐阜県",
+    "postcode": "501-3246",
+    "address": "岐阜県関市緑ケ丘2丁目5-31",
+    "lat": 35.49157,
+    "lng": 136.89936,
+    "hours": "10:30～19:30",
+    "telephone": "0575-29-3591",
+    "colocated": [
+      "201465"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208158"
   },
   {
     "shop_id": "209001",
