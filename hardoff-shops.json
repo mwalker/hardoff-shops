@@ -1765,6 +1765,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101127"
   },
   {
+    "shop_id": "101128",
+    "name": "ハードオフ東大阪若江店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "578-0944",
+    "address": "大阪府東大阪市若江西新町4-1-5",
+    "lat": 34.65461,
+    "lng": 135.59757,
+    "hours": "10:30～19:30",
+    "telephone": "06-4307-5667",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101128"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
