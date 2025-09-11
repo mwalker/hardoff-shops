@@ -10457,6 +10457,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201462"
   },
   {
+    "shop_id": "201463",
+    "name": "ハードオフ延岡平原店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "宮崎県",
+    "postcode": "882-0866",
+    "address": "宮崎県延岡市平原町5丁目687−1",
+    "lat": 32.55382,
+    "lng": 131.6788,
+    "hours": "10:00～20:00",
+    "telephone": "0982-20-0100",
+    "colocated": [
+      "203333"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201463"
+  },
+  {
     "shop_id": "201464",
     "name": "ハードオフ横浜青葉店",
     "brand": "hard_off",
@@ -14893,6 +14910,23 @@
       "205011"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203332"
+  },
+  {
+    "shop_id": "203333",
+    "name": "オフハウス延岡平原店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "宮崎県",
+    "postcode": "882-0866",
+    "address": "宮崎県延岡市平原町5丁目687−1",
+    "lat": 32.55382,
+    "lng": 131.6788,
+    "hours": "10:00～20:00",
+    "telephone": "0982-20-0101",
+    "colocated": [
+      "201463"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203333"
   },
   {
     "shop_id": "203334",
