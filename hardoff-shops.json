@@ -2356,7 +2356,10 @@
     "hours": "10:00～21:00",
     "telephone": "04-7136-7442",
     "colocated": [
-      "108052"
+      "101129",
+      "102045",
+      "108052",
+      "108055"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=102043"
   },
@@ -5047,7 +5050,10 @@
     "hours": "10:00～21:00",
     "telephone": "04-7136-7443",
     "colocated": [
-      "102043"
+      "101129",
+      "102043",
+      "102045",
+      "108055"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108052"
   },
@@ -5987,8 +5993,8 @@
     "brand": "hard_off",
     "domestic": true,
     "prefecture": "秋田県",
-    "postcode": "013-0063",
-    "address": "秋田県横手市婦気大堤字中田86",
+    "postcode": "013-0064",
+    "address": "秋田県横手市赤坂字大道向67-5",
     "lat": 39.295438,
     "lng": 140.555362,
     "hours": "10:00～20:00",
@@ -10989,8 +10995,8 @@
     "brand": "off_house",
     "domestic": true,
     "prefecture": "秋田県",
-    "postcode": "013-0063",
-    "address": "秋田県横手市婦気大堤字中田86",
+    "postcode": "013-0064",
+    "address": "秋田県横手市赤坂字大道向67-5",
     "lat": 39.295438,
     "lng": 140.555362,
     "hours": "10:00～20:00",
