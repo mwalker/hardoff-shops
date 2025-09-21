@@ -1780,6 +1780,26 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101128"
   },
   {
+    "shop_id": "101129",
+    "name": "ハードオフ行徳店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "272-0105",
+    "address": "千葉県市川市関ケ島16-2",
+    "lat": 35.68756,
+    "lng": 139.918,
+    "hours": "10:00～20:00",
+    "telephone": "047-325-9951",
+    "colocated": [
+      "102043",
+      "102045",
+      "108052",
+      "108055"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101129"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -2362,6 +2382,26 @@
       "108055"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=102043"
+  },
+  {
+    "shop_id": "102045",
+    "name": "ブックオフ行徳店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "272-0105",
+    "address": "千葉県市川市関ケ島16-2",
+    "lat": 35.68756,
+    "lng": 139.918,
+    "hours": "10:00～20:00",
+    "telephone": "047-325-9952",
+    "colocated": [
+      "101129",
+      "102043",
+      "108052",
+      "108055"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=102045"
   },
   {
     "shop_id": "103001",
@@ -5090,6 +5130,26 @@
     "telephone": "072-349-6623",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108054"
+  },
+  {
+    "shop_id": "108055",
+    "name": "ホビーオフ行徳店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "272-0105",
+    "address": "千葉県市川市関ケ島16-2",
+    "lat": 35.68756,
+    "lng": 139.918,
+    "hours": "10:00～20:00",
+    "telephone": "047-325-9953",
+    "colocated": [
+      "101129",
+      "102043",
+      "102045",
+      "108052"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108055"
   },
   {
     "shop_id": "113001",
