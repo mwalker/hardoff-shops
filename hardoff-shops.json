@@ -1798,6 +1798,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101129"
   },
   {
+    "shop_id": "101130",
+    "name": "ハードオフ東淀川店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "533-0022",
+    "address": "大阪府大阪市東淀川区菅原2丁目8-9",
+    "lat": 34.73866,
+    "lng": 135.52798,
+    "hours": "10:30～19:30",
+    "telephone": "06-6195-6330",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101130"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
