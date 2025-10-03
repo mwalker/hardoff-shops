@@ -6058,8 +6058,8 @@
     "prefecture": "秋田県",
     "postcode": "013-0064",
     "address": "秋田県横手市赤坂字大道向67-5",
-    "lat": 39.295438,
-    "lng": 140.555362,
+    "lat": 39.304076,
+    "lng": 140.546049,
     "hours": "10:00～20:00",
     "telephone": "0182-35-5260",
     "colocated": [
@@ -10862,6 +10862,303 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=202022"
   },
   {
+    "shop_id": "202023",
+    "name": "ブックオフ札幌南郷20丁目店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "003-0022",
+    "address": "北海道札幌市白石区南郷通20丁目南3-10",
+    "lat": 43.029204,
+    "lng": 141.437902,
+    "hours": "10:00～21:00",
+    "telephone": "011-827-7400",
+    "colocated": [
+      "201324",
+      "203216",
+      "208053"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202023"
+  },
+  {
+    "shop_id": "202024",
+    "name": "ブックオフ札幌伏古店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "007-0862",
+    "address": "北海道札幌市東区伏古二条4丁目3-8",
+    "lat": 43.084212523387,
+    "lng": 141.39117148581,
+    "hours": "10:00～21:00",
+    "telephone": "011-787-3141",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202024"
+  },
+  {
+    "shop_id": "202025",
+    "name": "ブックオフ札幌月寒東店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "062-0054",
+    "address": "北海道札幌市豊平区月寒東四条11丁目3-1",
+    "lat": 43.030501,
+    "lng": 141.412378,
+    "hours": "10:00～21:00",
+    "telephone": "011-857-2323",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202025"
+  },
+  {
+    "shop_id": "202026",
+    "name": "ブックオフ札幌北41条店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "007-0841",
+    "address": "北海道札幌市東区北四十一条東6-3-10",
+    "lat": 43.110682,
+    "lng": 141.353804,
+    "hours": "10:00～21:00",
+    "telephone": "011-721-1414",
+    "colocated": [
+      "203067"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202026"
+  },
+  {
+    "shop_id": "202027",
+    "name": "ブックオフ札幌光星店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "065-0007",
+    "address": "北海道札幌市東区北七条東8-2-1",
+    "lat": 43.07176,
+    "lng": 141.365708,
+    "hours": "10:00～21:00",
+    "telephone": "011-741-1446",
+    "colocated": [
+      "208016"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202027"
+  },
+  {
+    "shop_id": "202028",
+    "name": "ブックオフ札幌平岡店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "004-0876",
+    "address": "北海道札幌市清田区平岡六条1-1-15",
+    "lat": 43.010543,
+    "lng": 141.44891,
+    "hours": "10:00～21:00",
+    "telephone": "011-881-1888",
+    "colocated": [
+      "203011",
+      "208038"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202028"
+  },
+  {
+    "shop_id": "202029",
+    "name": "ブックオフ札幌中の島店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "062-0921",
+    "address": "北海道札幌市豊平区中の島一条4-7-1",
+    "lat": 43.03367,
+    "lng": 141.359147,
+    "hours": "10:00～21:00",
+    "telephone": "011-833-8310",
+    "colocated": [
+      "201410",
+      "203312",
+      "281002"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202029"
+  },
+  {
+    "shop_id": "202030",
+    "name": "ブックオフ札幌川下店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "003-0863",
+    "address": "北海道札幌市白石区川下三条5丁目1-23",
+    "lat": 43.048656718863,
+    "lng": 141.44724091094,
+    "hours": "10:00～21:00",
+    "telephone": "011-872-7712",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202030"
+  },
+  {
+    "shop_id": "202031",
+    "name": "ブックオフ札幌菊水元町店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "003-0822",
+    "address": "北海道札幌市白石区菊水元町二条4丁目5-5",
+    "lat": 43.066134,
+    "lng": 141.402867,
+    "hours": "10:00～21:00",
+    "telephone": "011-874-0114",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202031"
+  },
+  {
+    "shop_id": "202032",
+    "name": "ブックオフ帯広西5条店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "080-0014",
+    "address": "北海道帯広市西四条南31丁目1-2",
+    "lat": 42.896128,
+    "lng": 143.202222,
+    "hours": "10:00～21:00",
+    "telephone": "0155-28-7227",
+    "colocated": [
+      "201253",
+      "203136",
+      "208047"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202032"
+  },
+  {
+    "shop_id": "202033",
+    "name": "ブックオフ岩見沢店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "068-0854",
+    "address": "北海道岩見沢市大和四条6-2-4",
+    "lat": 43.187147,
+    "lng": 141.743063,
+    "hours": "10:00～21:00",
+    "telephone": "0126-23-8155",
+    "colocated": [
+      "201260",
+      "203142",
+      "208012"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202033"
+  },
+  {
+    "shop_id": "202034",
+    "name": "ブックオフ滝川店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "073-0013",
+    "address": "北海道滝川市南滝の川115-4",
+    "lat": 43.568653,
+    "lng": 141.931601,
+    "hours": "10:00～21:00",
+    "telephone": "0125-26-1280",
+    "colocated": [
+      "201295",
+      "203174",
+      "208039"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202034"
+  },
+  {
+    "shop_id": "202035",
+    "name": "ブックオフ江別店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "067-0064",
+    "address": "北海道江別市上江別430-10",
+    "lat": 43.097975,
+    "lng": 141.548721,
+    "hours": "10:00～21:00",
+    "telephone": "011-389-3899",
+    "colocated": [
+      "201311",
+      "203196",
+      "208042"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202035"
+  },
+  {
+    "shop_id": "202036",
+    "name": "ブックオフ小樽インター店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "047-0005",
+    "address": "北海道小樽市勝納町8-7",
+    "lat": 43.183764,
+    "lng": 141.016324,
+    "hours": "10:00～21:00",
+    "telephone": "0134-33-9991",
+    "colocated": [
+      "203202",
+      "208044"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202036"
+  },
+  {
+    "shop_id": "202037",
+    "name": "ブックオフ札幌あいの里店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "002-8071",
+    "address": "北海道札幌市北区あいの里一条6丁目2-2",
+    "lat": 43.15678,
+    "lng": 141.399783,
+    "hours": "10:00～20:00",
+    "telephone": "011-594-8863",
+    "colocated": [
+      "201325",
+      "203220",
+      "208054"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202037"
+  },
+  {
+    "shop_id": "202038",
+    "name": "ブックオフ音更店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "080-0111",
+    "address": "北海道河東郡音更町木野大通東12丁目3番1号",
+    "lat": 42.95784546,
+    "lng": 143.2065618,
+    "hours": "10:00～21:00",
+    "telephone": "0155-67-0170",
+    "colocated": [
+      "201349",
+      "203250",
+      "208071"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202038"
+  },
+  {
+    "shop_id": "202039",
+    "name": "ブックオフ菊水ロジ店（ネット販売）",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "003-0822",
+    "address": "北海道札幌市白石区菊水元町二条2丁目4-15",
+    "lat": 43.067387396494,
+    "lng": 141.40152595327,
+    "hours": null,
+    "telephone": "011-827-7005",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202039"
+  },
+  {
     "shop_id": "203001",
     "name": "オフハウス宇都宮戸祭店",
     "brand": "off_house",
@@ -11069,8 +11366,8 @@
     "prefecture": "秋田県",
     "postcode": "013-0064",
     "address": "秋田県横手市赤坂字大道向67-5",
-    "lat": 39.295438,
-    "lng": 140.555362,
+    "lat": 39.304076,
+    "lng": 140.546049,
     "hours": "10:00～20:00",
     "telephone": "0182-35-5265",
     "colocated": [
