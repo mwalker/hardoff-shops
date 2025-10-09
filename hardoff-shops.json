@@ -17806,6 +17806,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208158"
   },
   {
+    "shop_id": "208159",
+    "name": "ホビーオフアシコタウンあしかが店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "栃木県",
+    "postcode": "326-0005",
+    "address": "栃木県足利市大月町3-2",
+    "lat": 36.33436,
+    "lng": 139.4773,
+    "hours": "10:00～20:00",
+    "telephone": "0284-64-7069",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208159"
+  },
+  {
     "shop_id": "209001",
     "name": "ブックオン四街道店",
     "brand": "book_on",
