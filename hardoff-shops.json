@@ -1813,6 +1813,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101130"
   },
   {
+    "shop_id": "101131",
+    "name": "ハードオフ錦糸町マルイ店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "東京都",
+    "postcode": "130-0022",
+    "address": "東京都墨田区江東橋3丁目9-10",
+    "lat": 35.69497,
+    "lng": 139.81369,
+    "hours": "10:30～20:00",
+    "telephone": "03-6659-2021",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101131"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
