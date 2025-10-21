@@ -3926,6 +3926,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=103099"
   },
   {
+    "shop_id": "103100",
+    "name": "オフハウスイオンタウン富山上飯野店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "富山県",
+    "postcode": "930-0827",
+    "address": "富山県富山市上飯野41-5",
+    "lat": 36.71464,
+    "lng": 137.24884,
+    "hours": "10:00～20:00",
+    "telephone": "076-407-5531",
+    "colocated": [
+      "108056"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=103100"
+  },
+  {
     "shop_id": "104003",
     "name": "モードオフ吉祥寺店",
     "brand": "mode_off",
@@ -5168,6 +5185,23 @@
       "102045"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108055"
+  },
+  {
+    "shop_id": "108056",
+    "name": "ホビーオフイオンタウン富山上飯野店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "富山県",
+    "postcode": "930-0827",
+    "address": "富山県富山市上飯野41-5",
+    "lat": 36.71464,
+    "lng": 137.24884,
+    "hours": null,
+    "telephone": "076-407-5532",
+    "colocated": [
+      "103100"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108056"
   },
   {
     "shop_id": "113001",
