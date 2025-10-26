@@ -1828,6 +1828,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101131"
   },
   {
+    "shop_id": "101132",
+    "name": "ハードオフ豊中緑丘店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "560-0005",
+    "address": "大阪府豊中市西緑丘3丁目1-10",
+    "lat": 34.81169,
+    "lng": 135.47436,
+    "hours": "10:30～19:30",
+    "telephone": "06-4866-6454",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101132"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
