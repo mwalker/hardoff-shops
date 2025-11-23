@@ -15399,6 +15399,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203334"
   },
   {
+    "shop_id": "203335",
+    "name": "オフハウス鹿屋寿店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "鹿児島県",
+    "postcode": "893-0013",
+    "address": "鹿児島県鹿屋市笠之原町27-18",
+    "lat": 31.3874027,
+    "lng": 130.881034,
+    "hours": "10:00～20:00",
+    "telephone": "0994-40-9772",
+    "colocated": [
+      "201356"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203335"
+  },
+  {
     "shop_id": "204002",
     "name": "モードオフ八王子大和田店",
     "brand": "mode_off",
