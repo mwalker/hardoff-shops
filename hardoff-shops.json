@@ -1843,6 +1843,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101132"
   },
   {
+    "shop_id": "101133",
+    "name": "ハードオフ神戸灘店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "657-0033",
+    "address": "兵庫県神戸市灘区徳井町3丁目1-1",
+    "lat": 34.71481,
+    "lng": 135.24688,
+    "hours": "10:00～19:30",
+    "telephone": "078-200-5444",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101133"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -16005,7 +16020,7 @@
     "address": "北海道札幌市清田区平岡6条1-1-15",
     "lat": 43.010543,
     "lng": 141.44891,
-    "hours": "10:00～21:00",
+    "hours": "10:00～20:00",
     "telephone": "011-881-2500",
     "colocated": [
       "202028",
