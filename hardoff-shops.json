@@ -6680,21 +6680,6 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201140"
   },
   {
-    "shop_id": "201141",
-    "name": "ハードオフ安城店",
-    "brand": "hard_off",
-    "domestic": true,
-    "prefecture": "愛知県",
-    "postcode": "446-0066",
-    "address": "愛知県安城市池浦町池田上31-12",
-    "lat": 34.973232,
-    "lng": 137.085978,
-    "hours": "10:30～19:30",
-    "telephone": "0566-71-2169",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=201141"
-  },
-  {
     "shop_id": "201142",
     "name": "ハードオフ秦野渋沢店",
     "brand": "hard_off",
@@ -9821,21 +9806,6 @@
       "208112"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201415"
-  },
-  {
-    "shop_id": "201416",
-    "name": "ハードオフ本厚木一番街店",
-    "brand": "hard_off",
-    "domestic": true,
-    "prefecture": "神奈川県",
-    "postcode": "243-0018",
-    "address": "神奈川県厚木市中町2-7-23",
-    "lat": 35.44146636,
-    "lng": 139.3646756,
-    "hours": "10:30～19:30",
-    "telephone": "046-206-4725",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=201416"
   },
   {
     "shop_id": "201417",
@@ -16592,21 +16562,6 @@
       "203256"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208079"
-  },
-  {
-    "shop_id": "208080",
-    "name": "ホビーオフ本厚木一番街店",
-    "brand": "hobby_off",
-    "domestic": true,
-    "prefecture": "神奈川県",
-    "postcode": "243-0018",
-    "address": "神奈川県厚木市中町2-7-23",
-    "lat": 35.44146636,
-    "lng": 139.3646756,
-    "hours": "10:30～19:30",
-    "telephone": "046-206-4726",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=208080"
   },
   {
     "shop_id": "208081",
