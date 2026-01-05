@@ -1858,6 +1858,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101133"
   },
   {
+    "shop_id": "101134",
+    "name": "ハードオフ豊田日之出店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "愛知県",
+    "postcode": "471-0075",
+    "address": "愛知県豊田市日之出町2-13-5",
+    "lat": 35.08809,
+    "lng": 137.16205,
+    "hours": "10:00～20:00",
+    "telephone": "0565-41-6226",
+    "colocated": [
+      "108057"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101134"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -5232,6 +5249,23 @@
       "103100"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108056"
+  },
+  {
+    "shop_id": "108057",
+    "name": "ホビーオフ豊田日之出店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "愛知県",
+    "postcode": "471-0075",
+    "address": "愛知県豊田市日之出町2-13-5",
+    "lat": 35.08809,
+    "lng": 137.16205,
+    "hours": "10:00～20:00",
+    "telephone": "0565-41-6227",
+    "colocated": [
+      "101134"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108057"
   },
   {
     "shop_id": "113001",
