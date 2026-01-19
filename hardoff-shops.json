@@ -9664,8 +9664,7 @@
     "telephone": "043-309-9729",
     "colocated": [
       "202004",
-      "203307",
-      "209001"
+      "203307"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201404"
   },
@@ -9745,8 +9744,8 @@
     "prefecture": "埼玉県",
     "postcode": "350-0823",
     "address": "埼玉県川越市神明町7-19",
-    "lat": 35.931097,
-    "lng": 139.480429,
+    "lat": 35.93033,
+    "lng": 139.48049,
     "hours": "10:00～20:00",
     "telephone": "049-225-1077",
     "colocated": [
@@ -10701,8 +10700,7 @@
     "telephone": "043-309-9731",
     "colocated": [
       "201404",
-      "203307",
-      "209001"
+      "203307"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=202004"
   },
@@ -14940,8 +14938,7 @@
     "telephone": "043-309-9730",
     "colocated": [
       "201404",
-      "202004",
-      "209001"
+      "202004"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203307"
   },
@@ -15006,8 +15003,8 @@
     "prefecture": "埼玉県",
     "postcode": "350-0823",
     "address": "埼玉県川越市神明町7-19",
-    "lat": 35.931097,
-    "lng": 139.480429,
+    "lat": 35.93033,
+    "lng": 139.48049,
     "hours": "10:00～20:00",
     "telephone": "049-298-6042",
     "colocated": [
@@ -17054,8 +17051,8 @@
     "prefecture": "埼玉県",
     "postcode": "350-0823",
     "address": "埼玉県川越市神明町7-19",
-    "lat": 35.931097,
-    "lng": 139.480429,
+    "lat": 35.93033,
+    "lng": 139.48049,
     "hours": "10:00～20:00",
     "telephone": "049-298-6043",
     "colocated": [
@@ -17904,11 +17901,7 @@
     "lng": 140.162149,
     "hours": "10:00～20:00",
     "telephone": "043-312-4830",
-    "colocated": [
-      "201404",
-      "202004",
-      "203307"
-    ],
+    "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=209001"
   },
   {
