@@ -4252,7 +4252,7 @@
     "brand": "garage_off",
     "domestic": true,
     "prefecture": "新潟県",
-    "postcode": "940-2106",
+    "postcode": "940-2103",
     "address": "新潟県長岡市古正寺1-170-1",
     "lat": 37.454009,
     "lng": 138.817564,
@@ -5266,6 +5266,25 @@
       "101134"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108057"
+  },
+  {
+    "shop_id": "108058",
+    "name": "ホビーオフ鎌ヶ谷道野辺店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "273-0115",
+    "address": "千葉県鎌ケ谷市東道野辺5丁目11-38",
+    "lat": 35.750404,
+    "lng": 140.000764,
+    "hours": "10:00~21:00",
+    "telephone": "047-402-2200",
+    "colocated": [
+      "201318",
+      "202018",
+      "203205"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108058"
   },
   {
     "shop_id": "113001",
