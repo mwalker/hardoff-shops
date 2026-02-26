@@ -1875,6 +1875,38 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101134"
   },
   {
+    "shop_id": "101135",
+    "name": "ハードオフ岩出店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "和歌山県",
+    "postcode": "649-6235",
+    "address": "和歌山県岩出市西野25",
+    "lat": 34.25949,
+    "lng": 135.30684,
+    "hours": "10:00～20:00",
+    "telephone": "0736-66-8308",
+    "colocated": [
+      "103101"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101135"
+  },
+  {
+    "shop_id": "101136",
+    "name": "ハードオフ幻の渋谷店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "東京都",
+    "postcode": "150-8377",
+    "address": "東京都渋谷区宇田川町15-1渋谷パルコ4階",
+    "lat": 35.6620375,
+    "lng": 139.6988899,
+    "hours": "11:00～21:00(最終日～18:00)",
+    "telephone": "0254-23-8102",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101136"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -3988,6 +4020,23 @@
       "108056"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=103100"
+  },
+  {
+    "shop_id": "103101",
+    "name": "オフハウス岩出店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "和歌山県",
+    "postcode": "649-6235",
+    "address": "和歌山県岩出市西野25",
+    "lat": 34.25949,
+    "lng": 135.30684,
+    "hours": "10:00～20:00",
+    "telephone": "0736-66-8309",
+    "colocated": [
+      "101135"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=103101"
   },
   {
     "shop_id": "104003",
@@ -10688,6 +10737,23 @@
       "208158"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201465"
+  },
+  {
+    "shop_id": "201466",
+    "name": "ハードオフ神戸鈴蘭台店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "651-1131",
+    "address": "兵庫県神戸市北区北五葉1丁目13 1F",
+    "lat": 34.72792,
+    "lng": 135.13683,
+    "hours": "10:00～19:30",
+    "telephone": "078-959-6388",
+    "colocated": [
+      "208160"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201466"
   },
   {
     "shop_id": "202003",
@@ -17910,6 +17976,23 @@
     "telephone": "0284-64-7069",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208159"
+  },
+  {
+    "shop_id": "208160",
+    "name": "ホビーオフ神戸鈴蘭台店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "651-1131",
+    "address": "兵庫県神戸市北区北五葉1丁目13 1F",
+    "lat": 34.72792,
+    "lng": 135.13683,
+    "hours": "10:00～19:30",
+    "telephone": "078-959-6368",
+    "colocated": [
+      "201466"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208160"
   },
   {
     "shop_id": "209001",
