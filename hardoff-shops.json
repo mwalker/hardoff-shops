@@ -6376,21 +6376,6 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201096"
   },
   {
-    "shop_id": "201097",
-    "name": "ハードオフ小郡店",
-    "brand": "hard_off",
-    "domestic": true,
-    "prefecture": "山口県",
-    "postcode": "754-0002",
-    "address": "山口県山口市小郡下郷763-2",
-    "lat": 34.100167,
-    "lng": 131.393893,
-    "hours": "10:30～20:00",
-    "telephone": "083-974-2525",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=201097"
-  },
-  {
     "shop_id": "201098",
     "name": "ハードオフ郡山安積店",
     "brand": "hard_off",
@@ -11596,21 +11581,6 @@
       "208007"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203018"
-  },
-  {
-    "shop_id": "203019",
-    "name": "オフハウス小郡店",
-    "brand": "off_house",
-    "domestic": true,
-    "prefecture": "山口県",
-    "postcode": "754-0002",
-    "address": "山口県山口市小郡下郷763-2",
-    "lat": 34.100167,
-    "lng": 131.393893,
-    "hours": "10:30～20:00",
-    "telephone": "083-974-3737",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=203019"
   },
   {
     "shop_id": "203020",
