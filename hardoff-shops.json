@@ -5336,6 +5336,25 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108058"
   },
   {
+    "shop_id": "108059",
+    "name": "ホビーオフ四街道店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "284-0001",
+    "address": "千葉県四街道市大日466-32",
+    "lat": 35.676913,
+    "lng": 140.162149,
+    "hours": "10:00～20:00",
+    "telephone": "043-312-4830",
+    "colocated": [
+      "201404",
+      "202004",
+      "203307"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108059"
+  },
+  {
     "shop_id": "113001",
     "name": "ハードオフ工具館新潟近江店",
     "brand": "kougukan",
