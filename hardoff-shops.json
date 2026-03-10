@@ -1907,6 +1907,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101136"
   },
   {
+    "shop_id": "101137",
+    "name": "ハードオフ京都藤の森店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "京都府",
+    "postcode": "612-0029",
+    "address": "京都府京都市伏見区深草西浦町5丁目50-50",
+    "lat": 34.95785,
+    "lng": 135.76817,
+    "hours": "10:00～20:00",
+    "telephone": "075-606-6266",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101137"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -11359,7 +11374,7 @@
     "address": "栃木県宇都宮市陽東5-33-1",
     "lat": 36.557421,
     "lng": 139.934479,
-    "hours": "10:00～20:00",
+    "hours": "12:00～19:00",
     "telephone": "028-664-3651",
     "colocated": [
       "201050"
@@ -12233,7 +12248,7 @@
     "address": "埼玉県久喜市大字久喜本767-3",
     "lat": 36.074075,
     "lng": 139.663605,
-    "hours": "10:30～19:30",
+    "hours": "10:30(土日祝10:00)～19:30",
     "telephone": "0480-24-3221",
     "colocated": [
       "201077"
