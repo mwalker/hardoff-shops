@@ -1922,6 +1922,36 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101137"
   },
   {
+    "shop_id": "101138",
+    "name": "ハードオフエディオン枚方店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "573-1163",
+    "address": "大阪府枚方市甲斐田新町8-1 1F",
+    "lat": 34.821655,
+    "lng": 135.677124,
+    "hours": "10:00～20:00",
+    "telephone": "072-896-8712",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101138"
+  },
+  {
+    "shop_id": "101139",
+    "name": "ハードオフ新宿マルイメン",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "東京都",
+    "postcode": "160-0022",
+    "address": "東京都新宿区新宿5丁目16-4 新宿マルイメン",
+    "lat": 35.692524,
+    "lng": 139.706252,
+    "hours": "11:00～20:00",
+    "telephone": "03-5990-2520",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101139"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
