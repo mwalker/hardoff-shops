@@ -5391,7 +5391,7 @@
     "lat": 35.676913,
     "lng": 140.162149,
     "hours": "10:00～20:00",
-    "telephone": "043-312-4830",
+    "telephone": "043-309-9731",
     "colocated": [
       "201404",
       "202004",
@@ -5606,21 +5606,6 @@
     "telephone": "025-250-0806",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=131004"
-  },
-  {
-    "shop_id": "132001",
-    "name": "オフハウスKIDSそよら金剛",
-    "brand": "off_house_kids",
-    "domestic": true,
-    "prefecture": "大阪府",
-    "postcode": "589-0011",
-    "address": "大阪府大阪狭山市半田1丁目22",
-    "lat": 34.496934790737,
-    "lng": 135.55748615984,
-    "hours": "10:00～21:00",
-    "telephone": "072-349-6623",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=132001"
   },
   {
     "shop_id": "191003",
@@ -18030,21 +18015,6 @@
       "201466"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208160"
-  },
-  {
-    "shop_id": "209001",
-    "name": "ブックオン四街道店",
-    "brand": "book_on",
-    "domestic": true,
-    "prefecture": "千葉県",
-    "postcode": "284-0001",
-    "address": "千葉県四街道市大日466-32",
-    "lat": 35.676913,
-    "lng": 140.162149,
-    "hours": "10:00～20:00",
-    "telephone": "043-312-4830",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=209001"
   },
   {
     "shop_id": "213001",
