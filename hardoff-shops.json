@@ -10791,6 +10791,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201466"
   },
   {
+    "shop_id": "201467",
+    "name": "ハードオフ名古屋高針店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "愛知県",
+    "postcode": "465-0063",
+    "address": "愛知県名古屋市名東区新宿2-26",
+    "lat": 35.152754,
+    "lng": 137.010171,
+    "hours": "10:30～19:30",
+    "telephone": "052-703-2321",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201467"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
