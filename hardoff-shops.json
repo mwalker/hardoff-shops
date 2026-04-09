@@ -2551,6 +2551,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=102045"
   },
   {
+    "shop_id": "102046",
+    "name": "ブックオフ千葉成東店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "289-1326",
+    "address": "千葉県山武市成東1808-1",
+    "lat": 35.59626,
+    "lng": 140.39869,
+    "hours": "10:00～20:00",
+    "telephone": "0475-53-6802",
+    "colocated": [
+      "103102"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=102046"
+  },
+  {
     "shop_id": "103001",
     "name": "オフハウス柏崎店",
     "brand": "off_house",
@@ -3069,7 +3086,7 @@
     "address": "新潟県五泉市太田新田925",
     "lat": 37.744252,
     "lng": 139.187234,
-    "hours": "10:30～19:30",
+    "hours": "10:00～19:00",
     "telephone": "0250-48-5188",
     "colocated": [
       "102027"
@@ -4082,6 +4099,23 @@
       "101135"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=103101"
+  },
+  {
+    "shop_id": "103102",
+    "name": "オフハウス千葉成東店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "千葉県",
+    "postcode": "289-1326",
+    "address": "千葉県山武市成東1808-1",
+    "lat": 35.59626,
+    "lng": 140.39869,
+    "hours": "10:00～20:00",
+    "telephone": "0475-53-6803",
+    "colocated": [
+      "102046"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=103102"
   },
   {
     "shop_id": "104003",
