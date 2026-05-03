@@ -1952,6 +1952,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101139"
   },
   {
+    "shop_id": "101140",
+    "name": "ハードオフコーナン和歌山中之島店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "和歌山県",
+    "postcode": "640-8344",
+    "address": "和歌山県和歌山市納定104コーナン中之島2F",
+    "lat": 34.2383,
+    "lng": 135.1895,
+    "hours": "10:00～20:00",
+    "telephone": "073-494-4367",
+    "colocated": [
+      "108060"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101140"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -5432,6 +5449,23 @@
       "203307"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108059"
+  },
+  {
+    "shop_id": "108060",
+    "name": "ホビーオフコーナン和歌山中之島店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "和歌山県",
+    "postcode": "640-8344",
+    "address": "和歌山県和歌山市納定104コーナン中之島2F",
+    "lat": 34.2383,
+    "lng": 135.1895,
+    "hours": "10:00～20:00",
+    "telephone": "073-494-4368",
+    "colocated": [
+      "101140"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108060"
   },
   {
     "shop_id": "113001",
