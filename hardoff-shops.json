@@ -4495,6 +4495,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=105011"
   },
   {
+    "shop_id": "105012",
+    "name": "ガレージオフ佐久小諸店",
+    "brand": "garage_off",
+    "domestic": true,
+    "prefecture": "長野県",
+    "postcode": "384-0808",
+    "address": "長野県小諸市御影新田2272番地1",
+    "lat": 36.30023,
+    "lng": 138.46734,
+    "hours": "10：00-20：00",
+    "telephone": "0267-46-8571",
+    "colocated": [
+      "113008"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=105012"
+  },
+  {
     "shop_id": "106001",
     "name": "リカーオフ高円寺純情商店街店",
     "brand": "liquor_off",
@@ -5580,6 +5597,23 @@
     "telephone": "025-520-5117",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=113007"
+  },
+  {
+    "shop_id": "113008",
+    "name": "ハードオフ工具館佐久小諸店",
+    "brand": "kougukan",
+    "domestic": true,
+    "prefecture": "長野県",
+    "postcode": "384-0808",
+    "address": "長野県小諸市御影新田2272番地1",
+    "lat": 36.30023,
+    "lng": 138.46734,
+    "hours": "10：00-20：00",
+    "telephone": "0267-46-8572",
+    "colocated": [
+      "105012"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=113008"
   },
   {
     "shop_id": "114001",
