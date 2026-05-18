@@ -10908,6 +10908,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201467"
   },
   {
+    "shop_id": "201468",
+    "name": "ハードオフ敦賀木崎店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "福井県",
+    "postcode": "914-0814",
+    "address": "福井県敦賀市木崎12-5-1",
+    "lat": 35.63993,
+    "lng": 136.04829,
+    "hours": "10:00～20:00",
+    "telephone": "0770-37-5020",
+    "colocated": [
+      "208162"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201468"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -18132,6 +18149,23 @@
       "201466"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208160"
+  },
+  {
+    "shop_id": "208162",
+    "name": "ホビーオフ敦賀木崎店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "福井県",
+    "postcode": "914-0814",
+    "address": "福井県敦賀市木崎12-5-1",
+    "lat": 35.63993,
+    "lng": 136.04829,
+    "hours": "10:00～20:00",
+    "telephone": "0770-37-5020",
+    "colocated": [
+      "201468"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208162"
   },
   {
     "shop_id": "213001",
