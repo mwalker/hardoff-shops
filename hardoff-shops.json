@@ -1969,6 +1969,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101140"
   },
   {
+    "shop_id": "101141",
+    "name": "ハードオフ豊中小曽根店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "561-0813",
+    "address": "大阪府豊中市小曽根4-1-5",
+    "lat": 34.75748,
+    "lng": 135.48446,
+    "hours": "10:00～20:00",
+    "telephone": "06-6398-7762",
+    "colocated": [
+      "108061"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101141"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -5485,6 +5502,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108060"
   },
   {
+    "shop_id": "108061",
+    "name": "ホビーオフ豊中小曽根店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "561-0813",
+    "address": "大阪府豊中市小曽根4-1-5",
+    "lat": 34.75748,
+    "lng": 135.48446,
+    "hours": "10:00～20:00",
+    "telephone": "06-6398-7763",
+    "colocated": [
+      "101141"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108061"
+  },
+  {
     "shop_id": "113001",
     "name": "ハードオフ工具館新潟近江店",
     "brand": "kougukan",
@@ -7816,7 +7850,8 @@
     "hours": "10:00～20:00",
     "telephone": "0144-52-5770",
     "colocated": [
-      "203122"
+      "203122",
+      "208161"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201243"
   },
@@ -12736,7 +12771,8 @@
     "hours": "10:00～20:00",
     "telephone": "0144-52-5771",
     "colocated": [
-      "201243"
+      "201243",
+      "208161"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203122"
   },
