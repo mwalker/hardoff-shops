@@ -7363,7 +7363,7 @@
     "address": "北海道網走市駒場北5丁目84-14",
     "lat": 44.001237,
     "lng": 144.284965,
-    "hours": "10:00～20:00",
+    "hours": "10:00～19:00",
     "telephone": "0152-61-1688",
     "colocated": [
       "203061"
@@ -12262,7 +12262,7 @@
     "address": "北海道網走市駒場北5丁目84-14",
     "lat": 44.001237,
     "lng": 144.284965,
-    "hours": "10:00～20:00",
+    "hours": "10:00～19:00",
     "telephone": "0152-61-1788",
     "colocated": [
       "201181"
@@ -18185,6 +18185,24 @@
       "201466"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208160"
+  },
+  {
+    "shop_id": "208161",
+    "name": "ホビーオフ苫小牧店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "053-0052",
+    "address": "北海道苫小牧市新開町4-1-3",
+    "lat": 42.659502,
+    "lng": 141.644162,
+    "hours": "10:00～20:00",
+    "telephone": "0144-52-5770",
+    "colocated": [
+      "201243",
+      "203122"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208161"
   },
   {
     "shop_id": "208162",
