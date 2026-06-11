@@ -1986,6 +1986,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101141"
   },
   {
+    "shop_id": "101142",
+    "name": "ハードオフ小牧パワーズ店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "愛知県",
+    "postcode": "485-0016",
+    "address": "愛知県小牧市間々原新田新池980-2",
+    "lat": 35.30122,
+    "lng": 136.91891,
+    "hours": "10:00～20:00",
+    "telephone": "0568-48-4440",
+    "colocated": [
+      "108062"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101142"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -5517,6 +5534,23 @@
       "101141"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108061"
+  },
+  {
+    "shop_id": "108062",
+    "name": "ホビーオフ小牧パワーズ店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "愛知県",
+    "postcode": "485-0016",
+    "address": "愛知県小牧市間々原新田新池980-2",
+    "lat": 35.30122,
+    "lng": 136.91891,
+    "hours": "10：00～20：00",
+    "telephone": "0568-48-4441",
+    "colocated": [
+      "101142"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108062"
   },
   {
     "shop_id": "113001",
