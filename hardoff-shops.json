@@ -18256,6 +18256,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208162"
   },
   {
+    "shop_id": "208163",
+    "name": "ホビーオフ松山中央店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "愛媛県",
+    "postcode": "791-8015",
+    "address": "愛媛県松山市中央2-82-1",
+    "lat": 33.855656,
+    "lng": 132.748229,
+    "hours": "10:00～20:00",
+    "telephone": "089-917-8135",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208163"
+  },
+  {
     "shop_id": "213001",
     "name": "ハードオフ工具館羽村神明台店",
     "brand": "kougukan",
