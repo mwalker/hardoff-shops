@@ -2003,6 +2003,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101142"
   },
   {
+    "shop_id": "101143",
+    "name": "ハードオフ宇治大久保店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "京都府",
+    "postcode": "611-0033",
+    "address": "京都府宇治市大久保町上ノ山43-13",
+    "lat": 34.87187,
+    "lng": 135.77798,
+    "hours": "10:00～20:00",
+    "telephone": "0774-79-0824",
+    "colocated": [
+      "108063"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101143"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -5551,6 +5568,23 @@
       "101142"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108062"
+  },
+  {
+    "shop_id": "108063",
+    "name": "ホビーオフ宇治大久保店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "京都府",
+    "postcode": "611-0033",
+    "address": "京都府宇治市大久保町上ノ山43-13",
+    "lat": 34.87187,
+    "lng": 135.77798,
+    "hours": "10:00～20:00",
+    "telephone": "0774-79-0825",
+    "colocated": [
+      "101143"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108063"
   },
   {
     "shop_id": "113001",
@@ -11551,21 +11585,6 @@
       "208071"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=202038"
-  },
-  {
-    "shop_id": "202039",
-    "name": "ブックオフ菊水ロジ店（ネット販売）",
-    "brand": "book_off",
-    "domestic": true,
-    "prefecture": "北海道",
-    "postcode": "003-0822",
-    "address": "北海道札幌市白石区菊水元町二条2丁目4-15",
-    "lat": 43.067387,
-    "lng": 141.401525,
-    "hours": null,
-    "telephone": "011-827-7005",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=202039"
   },
   {
     "shop_id": "203001",
