@@ -5415,7 +5415,7 @@
   },
   {
     "shop_id": "108054",
-    "name": "ホビーオフそよら金剛",
+    "name": "ホビーオフそよら金剛店",
     "brand": "hobby_off",
     "domestic": true,
     "prefecture": "大阪府",
@@ -11585,6 +11585,21 @@
       "208071"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=202038"
+  },
+  {
+    "shop_id": "202039",
+    "name": "ブックオフ菊水ロジ店（ネット販売）",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "003-0822",
+    "address": "北海道札幌市白石区菊水元町二条2丁目4-15",
+    "lat": 43.067387,
+    "lng": 141.401525,
+    "hours": null,
+    "telephone": "011-827-7005",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=202039"
   },
   {
     "shop_id": "203001",
