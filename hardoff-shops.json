@@ -2020,6 +2020,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101143"
   },
   {
+    "shop_id": "101144",
+    "name": "ハードオフ上野駅前店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "東京都",
+    "postcode": "110-0005",
+    "address": "東京都台東区上野4丁目10-7 ﾀﾂﾐﾋﾞﾙ4階",
+    "lat": 35.711,
+    "lng": 139.77431,
+    "hours": "11：00～20：00",
+    "telephone": "03-5846-8808",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101144"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
