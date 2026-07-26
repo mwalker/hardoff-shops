@@ -2037,6 +2037,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101144"
   },
   {
+    "shop_id": "101145",
+    "name": "ハードオフ大阪湯里店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "546-0021",
+    "address": "大阪府大阪市東住吉区照ケ丘矢田2-23-1",
+    "lat": 34.609155,
+    "lng": 135.53829,
+    "hours": "10:30～19:30",
+    "telephone": "06-6777-3305",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101145"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -5602,6 +5617,21 @@
       "101143"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108063"
+  },
+  {
+    "shop_id": "108064",
+    "name": "ホビーオフMEGAドン・キホーテUNY西大和店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "奈良県",
+    "postcode": "639-0218",
+    "address": "奈良県北葛城郡上牧町ささゆり台1-1-1",
+    "lat": 34.566465,
+    "lng": 135.720869,
+    "hours": "10:00～20:00",
+    "telephone": "0745-51-1575",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108064"
   },
   {
     "shop_id": "113001",
