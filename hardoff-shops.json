@@ -6436,21 +6436,6 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201077"
   },
   {
-    "shop_id": "201078",
-    "name": "ハードオフ高針店",
-    "brand": "hard_off",
-    "domestic": true,
-    "prefecture": "愛知県",
-    "postcode": "465-0063",
-    "address": "愛知県名古屋市名東区新宿2-26",
-    "lat": 35.152754,
-    "lng": 137.010171,
-    "hours": "10:30～19:30",
-    "telephone": "052-703-2321",
-    "colocated": [],
-    "url": "https://www.hardoff.co.jp/shop/detail/?p=201078"
-  },
-  {
     "shop_id": "201081",
     "name": "ハードオフ上尾本町店",
     "brand": "hard_off",
@@ -11073,6 +11058,23 @@
       "208162"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201468"
+  },
+  {
+    "shop_id": "201469",
+    "name": "ハードオフ岩沼店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "宮城県",
+    "postcode": "989-2412",
+    "address": "宮城県名取市堀内北竹68",
+    "lat": 38.121861,
+    "lng": 140.874238,
+    "hours": "10:00～20:00",
+    "telephone": "0223-35-6501",
+    "colocated": [
+      "208164"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201469"
   },
   {
     "shop_id": "202003",
@@ -18350,6 +18352,23 @@
     "telephone": "089-917-8135",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208163"
+  },
+  {
+    "shop_id": "208164",
+    "name": "ホビーオフ岩沼店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "宮城県",
+    "postcode": "989-2412",
+    "address": "宮城県名取市堀内北竹68",
+    "lat": 38.121861,
+    "lng": 140.874238,
+    "hours": "10:00～20:00",
+    "telephone": "0223-35-6501",
+    "colocated": [
+      "201469"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208164"
   },
   {
     "shop_id": "213001",
