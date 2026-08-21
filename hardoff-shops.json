@@ -2668,6 +2668,25 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=102046"
   },
   {
+    "shop_id": "102047",
+    "name": "ブックオフ龍ケ崎店",
+    "brand": "book_off",
+    "domestic": true,
+    "prefecture": "茨城県",
+    "postcode": "301-0822",
+    "address": "茨城県龍ケ崎市光順田1750",
+    "lat": 35.905561,
+    "lng": 140.197612,
+    "hours": "10:00～19:30",
+    "telephone": "0297-61-2811",
+    "colocated": [
+      "108065",
+      "201471",
+      "203336"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=102047"
+  },
+  {
     "shop_id": "103001",
     "name": "オフハウス柏崎店",
     "brand": "off_house",
@@ -5632,6 +5651,25 @@
     "telephone": "0745-51-1575",
     "colocated": [],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108064"
+  },
+  {
+    "shop_id": "108065",
+    "name": "ホビーオフ龍ケ崎店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "茨城県",
+    "postcode": "301-0822",
+    "address": "茨城県龍ケ崎市光順田1750",
+    "lat": 35.905561,
+    "lng": 140.197612,
+    "hours": "10:00～19:30",
+    "telephone": "0297-63-5031",
+    "colocated": [
+      "102047",
+      "201471",
+      "203336"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108065"
   },
   {
     "shop_id": "113001",
@@ -11077,6 +11115,25 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201469"
   },
   {
+    "shop_id": "201471",
+    "name": "ハードオフ龍ケ崎店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "茨城県",
+    "postcode": "301-0822",
+    "address": "茨城県龍ケ崎市光順田1750",
+    "lat": 35.905561,
+    "lng": 140.197612,
+    "hours": "10:00～19:30",
+    "telephone": "0297-85-5982",
+    "colocated": [
+      "102047",
+      "108065",
+      "203336"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201471"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -15812,6 +15869,25 @@
       "201356"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203335"
+  },
+  {
+    "shop_id": "203336",
+    "name": "オフハウス龍ケ崎店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "茨城県",
+    "postcode": "301-0822",
+    "address": "茨城県龍ケ崎市光順田1750",
+    "lat": 35.905561,
+    "lng": 140.197612,
+    "hours": "10:00～19:30",
+    "telephone": "0297-85-5980",
+    "colocated": [
+      "102047",
+      "108065",
+      "201471"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203336"
   },
   {
     "shop_id": "204002",
