@@ -2052,6 +2052,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101145"
   },
   {
+    "shop_id": "101146",
+    "name": "ハードオフ貝塚店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "597-0082",
+    "address": "大阪府貝塚市石才163",
+    "lat": 34.435198,
+    "lng": 135.361249,
+    "hours": "10:00～20:00",
+    "telephone": "072-468-8160",
+    "colocated": [
+      "103103"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101146"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -4237,6 +4254,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=103102"
   },
   {
+    "shop_id": "103103",
+    "name": "オフハウス貝塚店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "大阪府",
+    "postcode": "597-0082",
+    "address": "大阪府貝塚市石才163",
+    "lat": 34.435198,
+    "lng": 135.361249,
+    "hours": "10:00~20:00",
+    "telephone": "072-468-8161",
+    "colocated": [
+      "101146"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=103103"
+  },
+  {
     "shop_id": "104003",
     "name": "モードオフ吉祥寺店",
     "brand": "mode_off",
@@ -5801,6 +5835,21 @@
       "105012"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=113008"
+  },
+  {
+    "shop_id": "113009",
+    "name": "ハードオフ工具館富山上飯野店",
+    "brand": "kougukan",
+    "domestic": true,
+    "prefecture": "富山県",
+    "postcode": "930-0827",
+    "address": "富山県富山市上飯野2-8",
+    "lat": 36.710149,
+    "lng": 137.249229,
+    "hours": "10：00～20：00",
+    "telephone": "076-411-8067",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=113009"
   },
   {
     "shop_id": "114001",
@@ -15890,6 +15939,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203336"
   },
   {
+    "shop_id": "203337",
+    "name": "オフハウス小山粟宮店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "栃木県",
+    "postcode": "329-0201",
+    "address": "栃木県小山市粟宮441-1",
+    "lat": 36.280439,
+    "lng": 139.786492,
+    "hours": "10：00～19：00",
+    "telephone": "0285-38-6505",
+    "colocated": [
+      "208165"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203337"
+  },
+  {
     "shop_id": "204002",
     "name": "モードオフ八王子大和田店",
     "brand": "mode_off",
@@ -18445,6 +18511,23 @@
       "201469"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208164"
+  },
+  {
+    "shop_id": "208165",
+    "name": "ホビーオフ小山粟宮店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "栃木県",
+    "postcode": "329-0201",
+    "address": "栃木県小山市粟宮441-1",
+    "lat": 36.280439,
+    "lng": 139.786492,
+    "hours": "10：00～19：00",
+    "telephone": "0285-38-6512",
+    "colocated": [
+      "203337"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208165"
   },
   {
     "shop_id": "213001",
