@@ -11164,6 +11164,21 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201469"
   },
   {
+    "shop_id": "201470",
+    "name": "ハードオフグッデイ八幡東店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "福岡県",
+    "postcode": "805-0002",
+    "address": "福岡県北九州市八幡東区枝光2-7-67",
+    "lat": 33.883758,
+    "lng": 130.813562,
+    "hours": "9:00～19:00",
+    "telephone": "093-647-5530",
+    "colocated": [],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201470"
+  },
+  {
     "shop_id": "201471",
     "name": "ハードオフ龍ケ崎店",
     "brand": "hard_off",
