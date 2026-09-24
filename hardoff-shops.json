@@ -5708,6 +5708,24 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108065"
   },
   {
+    "shop_id": "108066",
+    "name": "ホビーオフ岩出店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "和歌山県",
+    "postcode": "649-6235",
+    "address": "和歌山県岩出市西野25",
+    "lat": 34.259799,
+    "lng": 135.306797,
+    "hours": "10:00～20:00",
+    "telephone": "0736-79-8108",
+    "colocated": [
+      "101135",
+      "103101"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108066"
+  },
+  {
     "shop_id": "113001",
     "name": "ハードオフ工具館新潟近江店",
     "brand": "kougukan",
@@ -15965,7 +15983,7 @@
     "address": "栃木県小山市粟宮441-1",
     "lat": 36.279106,
     "lng": 139.784682,
-    "hours": "10:00～19:00",
+    "hours": "10:00～19:00 ※買取受付 18：30まで",
     "telephone": "0285-38-6505",
     "colocated": [
       "208165"
