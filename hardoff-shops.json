@@ -2070,6 +2070,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101146"
   },
   {
+    "shop_id": "101147",
+    "name": "ハードオフ葛飾水元店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "東京都",
+    "postcode": "125-0035",
+    "address": "東京都葛飾区南水元4-18-10",
+    "lat": 35.780668,
+    "lng": 139.865754,
+    "hours": "10:00～20:00",
+    "telephone": "03-5876-6451",
+    "colocated": [
+      "108067"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101147"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -5724,6 +5741,23 @@
       "103101"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108066"
+  },
+  {
+    "shop_id": "108067",
+    "name": "ホビーオフ葛飾水元店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "東京都",
+    "postcode": "125-0035",
+    "address": "東京都葛飾区南水元4-18-10",
+    "lat": 35.780668,
+    "lng": 139.865754,
+    "hours": "10:00～20:00",
+    "telephone": "03-5876-6452",
+    "colocated": [
+      "101147"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108067"
   },
   {
     "shop_id": "113001",
