@@ -11252,6 +11252,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201471"
   },
   {
+    "shop_id": "201473",
+    "name": "ハードオフイオン乙金店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "福岡県",
+    "postcode": "816-0902",
+    "address": "福岡県大野城市乙金3丁目23-1イオン乙金SC 北街区",
+    "lat": 33.545696,
+    "lng": 130.49683,
+    "hours": "10:00～20:00",
+    "telephone": "092-404-5631",
+    "colocated": [
+      "203339"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201473"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -16023,6 +16040,23 @@
       "208165"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203337"
+  },
+  {
+    "shop_id": "203339",
+    "name": "オフハウスイオン乙金店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "福岡県",
+    "postcode": "816-0902",
+    "address": "福岡県大野城市乙金3丁目23-1イオン乙金SC 北街区",
+    "lat": 33.545696,
+    "lng": 130.49683,
+    "hours": "10:00～20:00",
+    "telephone": "092-404-5632",
+    "colocated": [
+      "201473"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203339"
   },
   {
     "shop_id": "204002",
