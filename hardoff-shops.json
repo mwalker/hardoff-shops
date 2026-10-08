@@ -11252,6 +11252,24 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201471"
   },
   {
+    "shop_id": "201472",
+    "name": "ハードオフ千歳店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "066-0076",
+    "address": "北海道千歳市あずさ6丁目2番2号",
+    "lat": 42.844635,
+    "lng": 141.652009,
+    "hours": "10:00～20:00",
+    "telephone": "0123-21-8848",
+    "colocated": [
+      "203338",
+      "208166"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201472"
+  },
+  {
     "shop_id": "201473",
     "name": "ハードオフイオン乙金店",
     "brand": "hard_off",
@@ -16042,6 +16060,24 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203337"
   },
   {
+    "shop_id": "203338",
+    "name": "オフハウス千歳店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "066-0076",
+    "address": "北海道千歳市あずさ6丁目2番",
+    "lat": 42.844635,
+    "lng": 141.652009,
+    "hours": "10:00～20:00",
+    "telephone": "0123-21-8849",
+    "colocated": [
+      "201472",
+      "208166"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203338"
+  },
+  {
     "shop_id": "203339",
     "name": "オフハウスイオン乙金店",
     "brand": "off_house",
@@ -18631,6 +18667,24 @@
       "203337"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208165"
+  },
+  {
+    "shop_id": "208166",
+    "name": "ホビーオフ千歳店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "北海道",
+    "postcode": "066-0076",
+    "address": "北海道千歳市あずさ6丁目2番",
+    "lat": 42.844635,
+    "lng": 141.652009,
+    "hours": "10:00～20:00",
+    "telephone": "0123-21-8859",
+    "colocated": [
+      "201472",
+      "203338"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208166"
   },
   {
     "shop_id": "213001",
