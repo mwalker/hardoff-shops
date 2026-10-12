@@ -18689,6 +18689,24 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208166"
   },
   {
+    "shop_id": "208167",
+    "name": "ホビーオフ清水岡町店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "静岡県",
+    "postcode": "424-0931",
+    "address": "静岡県静岡市清水区岡町",
+    "lat": 35.007989,
+    "lng": 138.485608,
+    "hours": "10:00～20:00",
+    "telephone": "054-351-0801",
+    "colocated": [
+      "201041",
+      "203218"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208167"
+  },
+  {
     "shop_id": "213001",
     "name": "ハードオフ工具館羽村神明台店",
     "brand": "kougukan",
