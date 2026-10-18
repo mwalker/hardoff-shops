@@ -11288,6 +11288,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201473"
   },
   {
+    "shop_id": "201474",
+    "name": "ハードオフ大垣店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "岐阜県",
+    "postcode": "503-0854",
+    "address": "岐阜県大垣市築捨町5丁目71",
+    "lat": 35.33499,
+    "lng": 136.620516,
+    "hours": "10:00～20:00",
+    "telephone": "0584-88-0300",
+    "colocated": [
+      "208168"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201474"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -18705,6 +18722,23 @@
       "203218"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208167"
+  },
+  {
+    "shop_id": "208168",
+    "name": "ホビーオフ大垣店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "岐阜県",
+    "postcode": "503-0854",
+    "address": "岐阜県大垣市築捨町5丁目71",
+    "lat": 35.33499,
+    "lng": 136.620516,
+    "hours": "10:00～20:00",
+    "telephone": "0584-88-0311",
+    "colocated": [
+      "201474"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208168"
   },
   {
     "shop_id": "213001",
