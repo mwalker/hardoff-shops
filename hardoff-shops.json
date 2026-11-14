@@ -5762,6 +5762,24 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=108067"
   },
   {
+    "shop_id": "108068",
+    "name": "ホビーオフイオンタウン桑名新西方店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "三重県",
+    "postcode": "511-0863",
+    "address": "三重県桑名市新西方7-22",
+    "lat": 35.06713228,
+    "lng": 136.6571975,
+    "hours": "10:00～20:00",
+    "telephone": "0594-87-6451",
+    "colocated": [
+      "101070",
+      "103065"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=108068"
+  },
+  {
     "shop_id": "113001",
     "name": "ハードオフ工具館新潟近江店",
     "brand": "kougukan",
