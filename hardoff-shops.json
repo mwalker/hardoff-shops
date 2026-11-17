@@ -11325,6 +11325,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=201474"
   },
   {
+    "shop_id": "201475",
+    "name": "ハードオフ宗像シティボウル店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "福岡県",
+    "postcode": "811-3422",
+    "address": "福岡県宗像市王丸字徳丸772",
+    "lat": 33.784796,
+    "lng": 130.547159,
+    "hours": "10:00～20:00",
+    "telephone": "0940-62-5651",
+    "colocated": [
+      "208169"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=201475"
+  },
+  {
     "shop_id": "202003",
     "name": "ブックオフ佐倉王子台店",
     "brand": "book_off",
@@ -18759,6 +18776,23 @@
       "201474"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208168"
+  },
+  {
+    "shop_id": "208169",
+    "name": "ホビーオフ宗像シティボウル店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "福岡県",
+    "postcode": "811-3422",
+    "address": "福岡県宗像市王丸字徳丸772",
+    "lat": 33.784796,
+    "lng": 130.547159,
+    "hours": "10:00～20:00",
+    "telephone": "0940-62-5652",
+    "colocated": [
+      "201475"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208169"
   },
   {
     "shop_id": "213001",
