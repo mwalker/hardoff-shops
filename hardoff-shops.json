@@ -2088,6 +2088,23 @@
     "url": "https://www.hardoff.co.jp/shop/detail/?p=101147"
   },
   {
+    "shop_id": "101148",
+    "name": "ハードオフ洲本店",
+    "brand": "hard_off",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "656-0121",
+    "address": "兵庫県南あわじ市山添242-1",
+    "lat": 34.329875,
+    "lng": 134.839471,
+    "hours": "10:00～20:00",
+    "telephone": "0799-53-6502",
+    "colocated": [
+      "103104"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=101148"
+  },
+  {
     "shop_id": "102002",
     "name": "ブックオフ新潟寺尾前通店",
     "brand": "book_off",
@@ -4290,6 +4307,23 @@
       "101146"
     ],
     "url": "https://www.hardoff.co.jp/shop/detail/?p=103103"
+  },
+  {
+    "shop_id": "103104",
+    "name": "オフハウス洲本店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "兵庫県",
+    "postcode": "656-0121",
+    "address": "兵庫県南あわじ市山添242-1",
+    "lat": 34.329875,
+    "lng": 134.839471,
+    "hours": "10:00～20:00",
+    "telephone": "0799-53-6503",
+    "colocated": [
+      "101148"
+    ],
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=103104"
   },
   {
     "shop_id": "104003",
