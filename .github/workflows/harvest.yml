@@ -1,0 +1,36 @@
+name: Harvest HARD OFF shops
+
+on:
+  push:
+    branches:
+      - 'main'
+    paths:
+      - 'hardoff-shops.py'
+  workflow_dispatch:
+  schedule:
+  - cron: '17 19 * * *'  # 04:17 in Japan
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+    - uses: actions/checkout@v4
+    - name: Install uv
+      uses: astral-sh/setup-uv@v3
+    - name: Harvest shops
+      run: uv run hardoff-shops.py
+    - name: Generate commit message
+      run: uv run scripts/generate-commit-message.py > /tmp/commit.txt
+    - name: Update data
+      run: mv "hardoff-shops-$(date -I).json" hardoff-shops.json
+    - name: Commit and push
+      run: |
+        git config user.name "Automated"
+        git config user.email "actions@users.noreply.github.com"
+        git add -A
+        git commit -F /tmp/commit.txt || exit 0
+        git pull --rebase
+        git push
