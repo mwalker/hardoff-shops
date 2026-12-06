@@ -22,9 +22,9 @@ jobs:
     permissions:
       contents: write
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Install uv
-      uses: astral-sh/setup-uv@v3
+      uses: astral-sh/setup-uv@v10.4.2
     - name: Harvest shops
       # A full refresh when the scraper itself changed, so a parsing fix
       # reaches every shop at once rather than over a week.
