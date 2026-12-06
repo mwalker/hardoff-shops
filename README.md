@@ -17,6 +17,16 @@ closed, were renamed or moved, followed by every field that changed
 ([csv-diff](https://github.com/simonw/csv-diff)), so the history doubles as a
 feed of changes: [Atom](https://github.com/mwalker/hardoff-shops/commits/main.atom).
 
+### Map
+
+[Every shop on a map](https://lite.datasette.io/?install=datasette-cluster-map&s.max_returned_rows=5000&json=https://github.com/mwalker/hardoff-shops/blob/main/hardoff-shops.json&pk=hardoff-shops.shop_id#/data?sql=select%0A++json_object%28%27title%27%2C+name%2C+%27description%27%2C+address%2C+%27link%27%2C+url%29+as+popup%2C%0A++lat%2C+lng%2C+brand%2C+prefecture%0Afrom+%5Bhardoff-shops%5D%0Awhere+lat+is+not+null),
+using [Datasette Lite](https://github.com/simonw/datasette-lite) and
+[datasette-cluster-map](https://datasette.io/plugins/datasette-cluster-map),
+which load the latest `hardoff-shops.json` into your browser. Each marker
+links to the shop's page; edit the SQL to filter, e.g. `and brand = 'hard_off'`.
+`s.max_returned_rows=5000` raises Datasette's limit of 1000 rows per query,
+which would otherwise leave shops off the map.
+
 ### History before December 2026
 
 The history goes back to July 2024. Until December 2026 the harvest ran on
