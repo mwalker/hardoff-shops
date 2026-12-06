@@ -15,9 +15,22 @@ Shops come from two places:
   30), which gives each domestic shop's brand and prefecture;
 - the shop sitemap, which also lists the overseas shops the search leaves out.
 
-Every shop's detail page is then read for its address, coordinates, hours
-and the rest. Requests are made one at a time with a pause between them, so a
-full run takes about 20 minutes.
+The search results give each shop's name, address, phone number and
+parking. Everything else (coordinates, hours, closing days, categories,
+links) is on the shop's detail page, so a detail page is read when:
+
+- the shop is new (not in the previous harvest),
+- its name, address, phone number or parking in the search changed,
+- its previous record lacks a field (one added to this script since), or
+- it's the shop's day in a weekly rotation (see refresh_day),
+
+and otherwise the previous harvest's record is kept, with brand, prefecture
+and pickup service updated from the search. So a change seen only on detail
+pages, such as new opening hours, shows up within a week; openings, closures,
+renames and moves the next day. --full reads every detail page.
+
+Requests are made one at a time with a pause between them: a daily run takes
+about 5 minutes, a full one about 20.
 
 A detail page that still fails after retries keeps the shop's record from the
 previous harvest (if there is one), so a passing network error doesn't show
@@ -25,12 +38,13 @@ up as a closed shop. The run fails, writing nothing, if too many pages fail
 or too few shops are found (a sign the site's layout changed).
 
 Usage:
-    uv run hardoff-shops.py [--output FILE] [--previous FILE] [--limit N]
+    uv run hardoff-shops.py [--full] [--output FILE] [--previous FILE] [--limit N]
 
 Writes hardoff-shops-YYYY-MM-DD.json by default.
 """
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -57,6 +71,7 @@ DELAY = 1.0  # seconds between requests
 RETRIES = 3
 TIMEOUT = 30
 
+ROTATION_DAYS = 7
 MIN_SHOPS = 1000  # 1149 in December 2026
 MAX_DETAIL_FAILURES = 20
 
@@ -97,6 +112,15 @@ def none_if_empty(value: str) -> str | None:
     return value if value and value != "-" else None
 
 
+def split_postcode(address: str | None) -> tuple[str | None, str | None]:
+    """'〒006-0005 北海道…' → ('006-0005', '北海道…'); overseas: (None, address)."""
+    if address:
+        m = re.match(r"〒\s*(\d{3}-\d{4})\s*(.*)", address)
+        if m:
+            return m.group(1), m.group(2) or None
+    return None, address
+
+
 # --- Search results (domestic shops) ---
 
 
@@ -117,7 +141,18 @@ def parse_search_page(html: str) -> tuple[dict[str, dict], str | None]:
             logo = li.select_one(".store_list2_logo")
             brand = next((c for c in (logo.get("class") or []) if c != "store_list2_logo"), None) if logo else None
             stats = [text(s) for s in li.select(".store_list2_stat span")]
+            data = [text(p) for p in li.select(".store_list2_data p")]
+            postcode, address = split_postcode(none_if_empty(data[0]) if data else None)
             shops[shop_id] = {
+                "name": text(li.select_one(".store_list2_ttl")),
+                "postcode": postcode,
+                "address": address,
+                "telephone": next(
+                    (none_if_empty(d.removeprefix("TEL:").strip()) for d in data if d.startswith("TEL:")), None
+                ),
+                "parking": next(
+                    (none_if_empty(d.split("：", 1)[1].strip()) for d in data if d.startswith("駐車場：")), None
+                ),
                 "brand": brand,
                 "prefecture": prefecture,
                 "pickup_purchase": next(
@@ -176,12 +211,7 @@ def parse_detail(shop_id: str, html: str) -> dict:
         td = rows.get(heading)
         return none_if_empty(text(td)) if td else None
 
-    address = row_text("所在地")
-    postcode = None
-    if address:
-        m = re.match(r"〒\s*(\d{3}-\d{4})\s*(.*)", address)
-        if m:
-            postcode, address = m.group(1), m.group(2)
+    postcode, address = split_postcode(row_text("所在地"))
 
     lat = lng = None
     access = None
@@ -300,6 +330,45 @@ def build_record(shop_id: str, detail: dict, listed: dict | None) -> dict:
     return {key: record.get(key) for key in FIELD_ORDER}
 
 
+# Fields the search shows too: a change in any of them means the shop's
+# detail page needs reading again.
+SEARCH_FIELDS = ("name", "postcode", "address", "telephone", "parking")
+
+
+def refresh_day(shop_id: str) -> int:
+    """The day of the rotation (0-6) the shop's detail page is re-read on.
+
+    Fixed by a hash of the shop id rather than the shop's place in the list,
+    so shops opening and closing don't move anyone else's day: each shop is
+    re-read every ROTATION_DAYS days (or 2 × that if a day's run is missed).
+    """
+    return int(hashlib.sha1(shop_id.encode()).hexdigest(), 16) % ROTATION_DAYS
+
+
+def detail_reason(shop_id: str, old: dict | None, listed: dict | None, today: date) -> str | None:
+    """Why the shop's detail page must be read today, or None to reuse old."""
+    if old is None:
+        return "new"
+    if set(FIELD_ORDER) - old.keys():
+        return "missing fields"
+    if listed and any(listed[f] != old[f] for f in SEARCH_FIELDS):
+        return "changed in search"
+    if refresh_day(shop_id) == today.toordinal() % ROTATION_DAYS:
+        return "rotation"
+    return None
+
+
+def reuse(old: dict, listed: dict | None) -> dict:
+    """The previous record, with what the search shows brought up to date."""
+    record = dict(old)
+    if listed:
+        record["brand"] = listed["brand"] or old["brand"]
+        record["prefecture"] = listed["prefecture"] or old["prefecture"]
+        if listed["pickup_purchase"] is not None:
+            record["pickup_purchase"] = listed["pickup_purchase"]
+    return {key: record.get(key) for key in FIELD_ORDER}
+
+
 def load_previous(path: Path) -> dict[str, dict]:
     if not path.exists():
         return {}
@@ -312,21 +381,43 @@ def main() -> None:
     parser.add_argument("--output", type=Path,
                         default=Path(f"hardoff-shops-{date.today().isoformat()}.json"))
     parser.add_argument("--previous", type=Path, default=Path("hardoff-shops.json"),
-                        help="last harvest, used for shops whose page fails to load")
+                        help="last harvest, reused for shops whose detail page isn't read")
+    parser.add_argument("--full", action="store_true",
+                        help="read every shop's detail page")
     parser.add_argument("--limit", type=int,
-                        help="only fetch this many detail pages (for testing; skips the checks)")
+                        help="read at most this many detail pages (for testing; skips the checks)")
     args = parser.parse_args()
 
     listed = harvest_search()
     sitemap = harvest_sitemap()
     print(f"{len(listed)} shops in the search, {len(sitemap)} in the sitemap", file=sys.stderr)
     shop_ids = sorted(set(listed) | set(sitemap), key=int)
-    if args.limit:
-        shop_ids = shop_ids[: args.limit]
 
     previous = load_previous(args.previous)
+    today = date.today()
+    reasons = {}
+    for shop_id in shop_ids:
+        reason = "full" if args.full else detail_reason(
+            shop_id, previous.get(shop_id), listed.get(shop_id), today)
+        if reason:
+            reasons[shop_id] = reason
+    if args.limit:
+        reasons = dict(list(reasons.items())[: args.limit])
+    counts = {}
+    for reason in reasons.values():
+        counts[reason] = counts.get(reason, 0) + 1
+    print(f"reading {len(reasons)} detail pages: {counts}", file=sys.stderr)
+    changed = [k for k, r in reasons.items() if r == "changed in search"]
+    if changed:
+        print(f"  changed in search: {changed}", file=sys.stderr)
+
     shops, failures = [], []
-    for i, shop_id in enumerate(shop_ids, 1):
+    done = 0
+    for shop_id in shop_ids:
+        if shop_id not in reasons:
+            if shop_id in previous:
+                shops.append(reuse(previous[shop_id], listed.get(shop_id)))
+            continue
         try:
             detail = parse_detail(shop_id, fetch(DETAIL_URL.format(shop_id)))
             shops.append(build_record(shop_id, detail, listed.get(shop_id)))
@@ -334,9 +425,10 @@ def main() -> None:
             failures.append(shop_id)
             print(f"  shop {shop_id} failed: {e}", file=sys.stderr)
             if shop_id in previous:
-                shops.append(previous[shop_id])
-        if i % 100 == 0:
-            print(f"{i}/{len(shop_ids)} shops", file=sys.stderr)
+                shops.append(reuse(previous[shop_id], listed.get(shop_id)))
+        done += 1
+        if done % 100 == 0:
+            print(f"{done}/{len(reasons)} detail pages", file=sys.stderr)
 
     if not args.limit:
         if len(failures) > MAX_DETAIL_FAILURES:

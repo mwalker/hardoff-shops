@@ -63,13 +63,27 @@ Photos are left out: their URLs change often and would swamp the diffs.
 
 `hardoff-shops.py` reads:
 
-1. the shop search with every brand ticked (about 40 pages), for each
-   domestic shop's brand and prefecture;
+1. the shop search with every brand ticked (about 40 pages), which shows
+   each domestic shop's name, brand, prefecture, address, phone number and
+   parking;
 2. the shop sitemap (`wp-sitemap-shop-1.xml`), which adds the overseas shops;
-3. every shop's detail page, for everything else.
+3. shop detail pages, for everything else (coordinates, hours, closing
+   days, categories, links).
 
-It makes one request at a time with a second between them, so a run takes
-about 20 minutes. It writes `hardoff-shops-YYYY-MM-DD.json`; the workflow
+Detail pages are read for new shops, shops whose entry in the search
+changed, and a seventh of the rest in rotation, so every shop's page is
+re-read once a week. Each shop's day in the rotation comes from a hash of
+its id, so it doesn't move as shops open and close. Other shops keep their
+record from the last harvest. Openings, closures, renames and moves show up
+the next day; a change seen only on a detail page, such as new opening
+hours, within a week (two, if the Action misses that shop's day).
+
+A full refresh reads every detail page. The workflow does one when
+`hardoff-shops.py` changes, so a parsing fix reaches every shop at once, and
+you can start one from the Actions tab (Run workflow → full).
+
+Requests are made one at a time with a second between them: a daily run
+takes about 3 minutes, a full one about 20. It writes `hardoff-shops-YYYY-MM-DD.json`; the workflow
 builds the commit message by comparing that with `hardoff-shops.json`, then
 replaces it.
 
@@ -84,6 +98,7 @@ With [uv](https://docs.astral.sh/uv/) (dependencies are inline in the scripts):
 
 ```
 uv run hardoff-shops.py                    # writes hardoff-shops-<today>.json
-uv run hardoff-shops.py --limit 5          # quick test: only 5 detail pages
+uv run hardoff-shops.py --full             # read every detail page
+uv run hardoff-shops.py --limit 5          # quick test: at most 5 detail pages
 uv run scripts/generate-commit-message.py  # compare today's file with hardoff-shops.json
 ```
