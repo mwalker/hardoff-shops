@@ -44,7 +44,7 @@
     "lng": 139.491118,
     "access": "村上駅より車で約10分、 村上瀬波インターチェンジ降りて鶴岡方面に車で約10分",
     "hours": "10:00～19:00",
-    "closed": "1/1",
+    "closed": "1月1日",
     "telephone": "0254-53-6096",
     "parking": "39台",
     "pickup_purchase": false,
@@ -2814,7 +2814,7 @@
     "lng": 139.580747,
     "access": "ＪＲ吉祥寺駅北口から徒歩約7分。 サンロード商店街の突き当たり左手。 道路渡った向かい側。五日市街道沿い。 モードオフ吉祥寺店隣り。アソルティ吉祥寺エストビル1階。 駐車場についてのご案内： 買い取り成立のお客様には、近隣コインパーキングのご利用料金200円分を当店が負担させていただきます。 ※駐輪場は完備しておりません。",
     "hours": "11:00～20:00",
-    "closed": "年中無休",
+    "closed": "年中無休(元旦休業日を除く)",
     "telephone": "0422-27-6890",
     "parking": "なし",
     "pickup_purchase": false,
@@ -15263,7 +15263,7 @@
     "lng": 139.58127,
     "access": "ＪＲ吉祥寺駅より徒歩５分。北口よりサンロード商店街をまっすぐ進んでいただき、五日市街道の交差点付近にございます。",
     "hours": "11:00～20:00",
-    "closed": "年中無休",
+    "closed": "年中無休(元旦休業日を除く)",
     "telephone": "0422-27-5608",
     "parking": "なし",
     "pickup_purchase": false,
@@ -15271,7 +15271,9 @@
     "complex": false,
     "colocated": [],
     "netmall": "https://netmall.hardoff.co.jp/shop/114002/",
-    "sns": [],
+    "sns": [
+      "https://twitter.com/pckan_kichi0808"
+    ],
     "links": [],
     "categories": [
       "パソコン",
@@ -15364,6 +15366,7 @@
     "netmall": "https://netmall.hardoff.co.jp/shop/131002/",
     "sns": [
       "https://twitter.com/hardoff_outdoor",
+      "https://www.instagram.com/outdoor_higashichiba/?hl=ja",
       "https://www.facebook.com/hardoff_outdoor"
     ],
     "links": [],
