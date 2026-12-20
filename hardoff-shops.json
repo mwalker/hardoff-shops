@@ -23933,7 +23933,7 @@
     "address": "東京都立川市栄町2-47-9",
     "lat": 35.711143,
     "lng": 139.428045,
-    "access": "立川駅北口バスターミナルより 6番～9番乗り場発の西武バス 停留所6つ目『昭和第一学園前』で下車 ハードオフ・オフハウス・ホビーオフ東大和店より車で15分 ハードオフ・オフハウス小平上水店より車で15分 店舗向かいに提携コインパーキング（タイムズ）20台あります ご来店頂いてレジに駐車券をご提示いただければ 入庫から1時間まで無料",
+    "access": "立川駅北口バスターミナルより 6番～9番乗り場発の西武バス 停留所6つ目『昭和第一学園前』で下車 ハードオフ・オフハウス・ホビーオフ東大和店より車で15分 ハードオフ・オフハウス小平上水店より車で15分 店舗向かいに提携コインパーキング（タイムズ）20台あります ご来店頂いてレジにてお声がけいただければ 入庫から1時間まで無料",
     "hours": "10:30～19:30",
     "closed": "年中無休",
     "telephone": "042-534-7757",
@@ -31239,7 +31239,7 @@
     "lng": 140.356723,
     "access": "アクセス：東北自動車道郡山南インター降り左折、安積永盛駅方面へ車で約15分（郡山南インター線沿い荒井のヨークベニマルさん斜め向かい）",
     "hours": "10:00～20:00",
-    "closed": "年中無休",
+    "closed": "元日",
     "telephone": "024-937-3820",
     "parking": "61台",
     "pickup_purchase": true,
@@ -31440,7 +31440,7 @@
     "closed": "年中無休",
     "telephone": "0234-35-1810",
     "parking": "36台",
-    "pickup_purchase": false,
+    "pickup_purchase": true,
     "car_rental": false,
     "complex": true,
     "colocated": [
@@ -42222,7 +42222,7 @@
     "colocated": [
       "201457"
     ],
-    "netmall": "https://netmall.hardoff.co.jp/shop/203330/",
+    "netmall": null,
     "sns": [],
     "links": [],
     "categories": [
@@ -42634,6 +42634,34 @@
     ],
     "other": {},
     "url": "https://www.hardoff.co.jp/shop/detail/?p=203339"
+  },
+  {
+    "shop_id": "203340",
+    "name": "オフハウスイオン戸畑店",
+    "brand": "off_house",
+    "domestic": true,
+    "prefecture": "福岡県",
+    "postcode": "804-0067",
+    "address": "福岡県北九州市戸畑区汐井町2-2",
+    "lat": 33.895411,
+    "lng": 130.820041,
+    "access": null,
+    "hours": "10:00～20:00",
+    "closed": "年中無休",
+    "telephone": "093-647-3335",
+    "parking": "2000台",
+    "pickup_purchase": false,
+    "car_rental": false,
+    "complex": true,
+    "colocated": [
+      "208170"
+    ],
+    "netmall": null,
+    "sns": [],
+    "links": [],
+    "categories": [],
+    "other": {},
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=203340"
   },
   {
     "shop_id": "204002",
@@ -49008,6 +49036,34 @@
     ],
     "other": {},
     "url": "https://www.hardoff.co.jp/shop/detail/?p=208169"
+  },
+  {
+    "shop_id": "208170",
+    "name": "ホビーオフイオン戸畑店",
+    "brand": "hobby_off",
+    "domestic": true,
+    "prefecture": "福岡県",
+    "postcode": "804-0067",
+    "address": "福岡県北九州市戸畑区汐井町2-2",
+    "lat": 33.895411,
+    "lng": 130.820041,
+    "access": null,
+    "hours": "10:00～20:00",
+    "closed": "年中無休",
+    "telephone": "093-647-3336",
+    "parking": "2000台",
+    "pickup_purchase": false,
+    "car_rental": false,
+    "complex": true,
+    "colocated": [
+      "203340"
+    ],
+    "netmall": null,
+    "sns": [],
+    "links": [],
+    "categories": [],
+    "other": {},
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=208170"
   },
   {
     "shop_id": "213001",
