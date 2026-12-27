@@ -9896,7 +9896,7 @@
     "telephone": "027-226-7561",
     "parking": "88台",
     "pickup_purchase": true,
-    "car_rental": true,
+    "car_rental": false,
     "complex": true,
     "colocated": [
       "101019"
@@ -12872,7 +12872,7 @@
     "lng": 137.962524,
     "access": "ＪＲ平田駅から徒歩５分 塩尻北インターより松本方向へ車で１０分",
     "hours": "10:00～20:00",
-    "closed": "年中無休",
+    "closed": null,
     "telephone": "0263-31-5632",
     "parking": "100台",
     "pickup_purchase": false,
@@ -18021,7 +18021,9 @@
       "203024"
     ],
     "netmall": "https://netmall.hardoff.co.jp/shop/201112/",
-    "sns": [],
+    "sns": [
+      "https://twitter.com/Hard_Off_Kume"
+    ],
     "links": [],
     "categories": [
       "オーディオ",
