@@ -8538,7 +8538,7 @@
     "lng": 140.332519,
     "access": "イオン山形北店様（北ジャスコ）隣 山形北インターより車で15分",
     "hours": "10:00～20:00",
-    "closed": "年中無休",
+    "closed": "年中無休（元旦のみ休業）",
     "telephone": "023-612-0233",
     "parking": "111台",
     "pickup_purchase": true,
@@ -22482,7 +22482,7 @@
     "lng": 129.963412,
     "access": "JR市布駅より車で5分 長崎自動車道多良見ICより車で2分",
     "hours": "10:00～20:00",
-    "closed": "年中無休",
+    "closed": "1/1のみ休業",
     "telephone": "0957-27-2611",
     "parking": "500台",
     "pickup_purchase": true,
@@ -29385,7 +29385,7 @@
     "colocated": [
       "208169"
     ],
-    "netmall": null,
+    "netmall": "https://netmall.hardoff.co.jp/shop/201475/",
     "sns": [],
     "links": [],
     "categories": [
@@ -37825,7 +37825,7 @@
     "lng": 129.836861,
     "access": "国道206号線沿い 長崎市内方面からですとミスターマックス様より琴海方面に車で3分ほどです",
     "hours": "10:00～20:00",
-    "closed": "年中無休",
+    "closed": "1月１日",
     "telephone": "095-894-9805",
     "parking": "56台",
     "pickup_purchase": false,
@@ -49040,7 +49040,7 @@
     "colocated": [
       "201475"
     ],
-    "netmall": null,
+    "netmall": "https://netmall.hardoff.co.jp/shop/208169/",
     "sns": [],
     "links": [],
     "categories": [
@@ -50483,5 +50483,33 @@
     ],
     "other": {},
     "url": "https://www.hardoff.co.jp/shop/detail/?p=327001"
+  },
+  {
+    "shop_id": "327002",
+    "name": "台湾 Hobby OFF TAIWAN 高雄駅一番街店",
+    "brand": null,
+    "domestic": false,
+    "prefecture": null,
+    "postcode": null,
+    "address": "高雄市三民區建國二路318號 B2",
+    "lat": 22.639812,
+    "lng": 120.302519,
+    "access": null,
+    "hours": null,
+    "closed": "年中無休",
+    "telephone": null,
+    "parking": null,
+    "pickup_purchase": false,
+    "car_rental": false,
+    "complex": false,
+    "colocated": [],
+    "netmall": null,
+    "sns": [],
+    "links": [
+      "http://www.hardoff.com.tw/"
+    ],
+    "categories": [],
+    "other": {},
+    "url": "https://www.hardoff.co.jp/shop/detail/?p=327002"
   }
 ]
