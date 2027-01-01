@@ -9063,7 +9063,7 @@
     "lat": 38.752977,
     "lng": 139.822142,
     "access": "鶴岡インターから酒田方面へ車で5分 ショッピングセンターVOICE敷地内です。",
-    "hours": "10:00～20：00",
+    "hours": "10:00～19：00",
     "closed": "年中無休",
     "telephone": "0235-29-1676",
     "parking": "100台",
@@ -28166,7 +28166,7 @@
     "colocated": [
       "203246"
     ],
-    "netmall": "https://netmall.hardoff.co.jp/shop/201447/",
+    "netmall": null,
     "sns": [
       "https://twitter.com/hotomuro"
     ],
@@ -29215,7 +29215,9 @@
       "203336"
     ],
     "netmall": "https://netmall.hardoff.co.jp/shop/201471/",
-    "sns": [],
+    "sns": [
+      "https://twitter.com/OH_ryugasaki"
+    ],
     "links": [],
     "categories": [
       "オーディオ",
@@ -31440,7 +31442,7 @@
     "lng": 139.845612,
     "access": "酒田みなとＩＣから、酒田駅方向へ車で約10分ほど進むと右手側にあります。イオンタウン酒田向かいです。",
     "hours": "10:00～19:00",
-    "closed": "年中無休",
+    "closed": "元日",
     "telephone": "0234-35-1810",
     "parking": "36台",
     "pickup_purchase": true,
@@ -34519,7 +34521,7 @@
     "lng": 140.5024,
     "access": "弘前駅城東口より徒歩約１５分、 大鰐弘前IC降りて弘前方面に車で約１５分、 黒石ＩＣ降りて弘前方面に車で約２０分",
     "hours": "10:00～20:00",
-    "closed": "年中無休",
+    "closed": "2027年は1月1日のみ定休日となります",
     "telephone": "0172-29-4242",
     "parking": "280台",
     "pickup_purchase": true,
